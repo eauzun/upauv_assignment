@@ -1,0 +1,5 @@
+lighting            : dim_r3
+frames              : 600 (visible=263, invisible=130, ambiguous/skipped=207)
+detection rate      : 96.6 %  (>= 90)  PASS
+false detection rate: 0.0 %  (<= 5)   PASS
+mean center error   : 0.46 px (<= 10)  PASS

@@ -1,0 +1,5 @@
+lighting            : normal_r3
+frames              : 600 (visible=250, invisible=129, ambiguous/skipped=221)
+detection rate      : 90.4 %  (>= 90)  PASS
+false detection rate: 0.0 %  (<= 5)   PASS
+mean center error   : 0.66 px (<= 10)  PASS

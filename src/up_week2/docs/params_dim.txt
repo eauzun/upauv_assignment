@@ -1,0 +1,5 @@
+Integer value is: 3
+Integer value is: 5
+Integer value is: 110
+Integer value is: 30
+Double value is: 60.0
