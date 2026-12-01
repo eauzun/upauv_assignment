@@ -1,0 +1,23 @@
+state_estimator:
+  ros__parameters:
+    use_sim_time: true
+    rate: 50.0              # Hz, /odometry/filtered ve TF yayin hizi
+    calib_time: 5.0         # s, baslangicta arac duragan olmali
+    sensor_timeout: 2.0     # s, bu sureden uzun susan sensor atlanir
+    use_mag: true           # yaw duzeltmesi (manyetometre)
+    use_accel: true         # ivme girdisi
+    # surec gurultusu
+    gyro_noise: 0.005       # rad/s, IMU gyro (SDF stddev), TODO: BNO085 datasheet
+    gyro_bias_walk: 1.0e-5  # rad/s/sqrt(s)
+    accel_noise: 0.05       # m/s^2, IMU ivme (SDF stddev)
+    vel_walk: 0.05          # m/s/sqrt(s), modellenmemis ivme
+    # olcum gurultusu
+    dvl_noise: 0.01         # m/s, TODO: DVL datasheet
+    mag_noise: 0.02         # rad, ~ sigma_B (5e-7 T) / yatay alan (2.36e-5 T)
+    # baslangic belirsizligi (std)
+    p0_pos: 1.0e-4
+    p0_yaw: 5.0e-3
+    p0_vel: 2.0e-2
+    p0_gyro_bias: 5.0e-4
+    odom_frame: odom
+    base_frame: base_link

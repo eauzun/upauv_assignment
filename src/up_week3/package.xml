@@ -16,6 +16,7 @@
   <depend>nav_msgs</depend>
   <depend>vision_msgs</depend>
   <depend>tf2_ros</depend>
+  <depend>eigen</depend>
 
   <exec_depend>up_week1</exec_depend>
   <exec_depend>up_week2</exec_depend>

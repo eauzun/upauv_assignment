@@ -24,6 +24,7 @@ START = {'a': (-5.0, -5.0, 0.0), 'b': (-5.0, -5.0, 0.0)}
 BRIDGE_ARGS = [
     '/model/%s/cmd_vel@geometry_msgs/msg/Twist]ignition.msgs.Twist' % VEHICLE,
     '/imu/data_raw@sensor_msgs/msg/Imu[ignition.msgs.IMU',
+    '/imu/mag@sensor_msgs/msg/MagneticField[ignition.msgs.Magnetometer',
     '/acoustic/front@sensor_msgs/msg/LaserScan[ignition.msgs.LaserScan',
     '/acoustic/left@sensor_msgs/msg/LaserScan[ignition.msgs.LaserScan',
     '/acoustic/right@sensor_msgs/msg/LaserScan[ignition.msgs.LaserScan',
@@ -82,6 +83,9 @@ def _setup(context, *args, **kwargs):
             'detector.yaml' if lighting == 'normal' else 'detector_dim.yaml')
 
     world = _make_world(share, maze, lighting)
+    sensors_yaml = os.path.join(share, 'config', 'sensors.yaml')
+    estimator_yaml = os.path.join(share, 'config', 'estimator.yaml')
+    estimator_yaml = os.path.join(share, 'config', 'estimator.yaml')
 
     spawn = Node(
         package='ros_gz_sim', executable='create', name='spawn_auv',
@@ -107,6 +111,19 @@ def _setup(context, *args, **kwargs):
         TimerAction(period=delay, actions=[spawn]),
         Node(package='up_week2', executable='red_target_detector',
              name='red_target_detector', parameters=[params], output='screen'),
+        Node(package='up_week3', executable='range_sim', name='range_sim',
+             parameters=[sensors_yaml], output='screen'),
+        Node(package='up_week3', executable='dvl_sim', name='dvl_sim',
+             parameters=[sensors_yaml], output='screen'),
+        Node(package='up_week3', executable='raw_odometry',
+             name='raw_odometry', parameters=[sensors_yaml],
+             output='screen'),
+        Node(package='up_week3', executable='state_estimator',
+             name='state_estimator', parameters=[estimator_yaml],
+             output='screen'),
+        Node(package='up_week3', executable='state_estimator',
+             name='state_estimator', parameters=[estimator_yaml],
+             output='screen'),
     ]
 
 
