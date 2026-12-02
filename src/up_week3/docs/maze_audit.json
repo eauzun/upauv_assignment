@@ -1,0 +1,24 @@
+{
+  "a": {
+    "method": "Evaluation-only corridor-centre graph at 2.5 m pitch, swept body checked at 0.05 m. Not an exhaustive continuous geometric proof.",
+    "reachable_nodes": 19,
+    "edges": 19,
+    "cycle_rank": 1,
+    "dead_ends": 4,
+    "junctions": 4,
+    "shortest_centre_graph_path_m": 35.0,
+    "turns_on_this_shortest_graph_path": 6,
+    "target_not_initially_visible": true
+  },
+  "b": {
+    "method": "Evaluation-only corridor-centre graph at 2.5 m pitch, swept body checked at 0.05 m. Not an exhaustive continuous geometric proof.",
+    "reachable_nodes": 18,
+    "edges": 18,
+    "cycle_rank": 1,
+    "dead_ends": 4,
+    "junctions": 4,
+    "shortest_centre_graph_path_m": 35.0,
+    "turns_on_this_shortest_graph_path": 6,
+    "target_not_initially_visible": true
+  }
+}

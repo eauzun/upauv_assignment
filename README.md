@@ -224,9 +224,5 @@ ros2 param set /red_target_detector min_area -5.0         # rejected
 
 ## Week 3
 
-<details>
-<summary><b>Week 3</b> (click to expand)</summary>
-
-Not started yet.
-
-</details>
+See [the Week 3 package documentation](src/up_week3/README.md) for setup, architecture,
+sensor noise, parameter tables, maze plans, evaluation and delivery status.

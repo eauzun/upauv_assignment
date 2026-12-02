@@ -9,19 +9,20 @@ from launch.actions import (DeclareLaunchArgument, IncludeLaunchDescription,
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
+from launch.conditions import IfCondition
 
 WEEK1_PKG = 'up_week1'
 WEEK1_LAUNCH = 'week1.launch.py'
 WORLD_NAME = 'up_maze'
 VEHICLE = 'auv_hex'
 
-# TODO: up_week2'nin dim dunyasindaki gunes degeriyle esitle
-DIM_SUN_DIFFUSE = '0.12 0.12 0.12 1'
+DIM_SUN_DIFFUSE = '0.3 0.3 0.3 1'
 
-# maze -> varsayilan baslangic (x, y, yaw); launch argumanlariyla ezilir
+# Default start pose (x, y, yaw) per maze. Launch arguments can override it.
 START = {'a': (-5.0, -5.0, 0.0), 'b': (-5.0, -5.0, 0.0)}
 
 BRIDGE_ARGS = [
+    "/navigation/scan@sensor_msgs/msg/LaserScan[ignition.msgs.LaserScan",
     '/model/%s/cmd_vel@geometry_msgs/msg/Twist]ignition.msgs.Twist' % VEHICLE,
     '/imu/data_raw@sensor_msgs/msg/Imu[ignition.msgs.IMU',
     '/imu/mag@sensor_msgs/msg/MagneticField[ignition.msgs.Magnetometer',
@@ -29,7 +30,7 @@ BRIDGE_ARGS = [
     '/acoustic/left@sensor_msgs/msg/LaserScan[ignition.msgs.LaserScan',
     '/acoustic/right@sensor_msgs/msg/LaserScan[ignition.msgs.LaserScan',
     '/acoustic/bottom@sensor_msgs/msg/LaserScan[ignition.msgs.LaserScan',
-    # Asagidaki ikisi SADECE degerlendirme araci icin (fuzyon/kesif kullanmaz)
+    # The next two topics are for evaluation. Estimation and exploration do not subscribe to them.
     '/auv/contact@ros_gz_interfaces/msg/Contacts[ignition.msgs.Contacts',
     '/ground_truth/odom@nav_msgs/msg/Odometry[ignition.msgs.Odometry',
 ]
@@ -85,7 +86,6 @@ def _setup(context, *args, **kwargs):
     world = _make_world(share, maze, lighting)
     sensors_yaml = os.path.join(share, 'config', 'sensors.yaml')
     estimator_yaml = os.path.join(share, 'config', 'estimator.yaml')
-    estimator_yaml = os.path.join(share, 'config', 'estimator.yaml')
 
     spawn = Node(
         package='ros_gz_sim', executable='create', name='spawn_auv',
@@ -96,6 +96,18 @@ def _setup(context, *args, **kwargs):
         output='screen')
 
     return [
+        Node(package='up_week3', executable='evaluate_run.py', name='week3_evaluator',
+             condition=IfCondition(LaunchConfiguration('evaluate')),
+             parameters=[{'use_sim_time': True, 'world_file': os.path.join(share,'worlds','maze_%s.sdf' % maze),
+                          'out_dir': LaunchConfiguration('evaluation_dir'), 'run_id': LaunchConfiguration('run_id'),
+                          'maze': maze, 'lighting': lighting, 'start_x': float(x), 'start_y': float(y),
+                          'start_yaw': float(yaw)}], output='screen'),
+        Node(package='up_week3', executable='sensor_dropout.py', name='dvl_dropout_test',
+             condition=IfCondition(LaunchConfiguration('dropout')),
+             parameters=[{'use_sim_time':True,'at':60.0,'duration':5.0}], output='screen'),
+        Node(package='rviz2', executable='rviz2', name='rviz2',
+             condition=IfCondition(LaunchConfiguration('rviz')),
+             arguments=['-d', os.path.join(share,'config','week3.rviz')], parameters=[{'use_sim_time':True}]),
         IncludeLaunchDescription(
             PythonLaunchDescriptionSource(os.path.join(
                 get_package_share_directory(WEEK1_PKG), 'launch', WEEK1_LAUNCH)),
@@ -121,9 +133,9 @@ def _setup(context, *args, **kwargs):
         Node(package='up_week3', executable='state_estimator',
              name='state_estimator', parameters=[estimator_yaml],
              output='screen'),
-        Node(package='up_week3', executable='state_estimator',
-             name='state_estimator', parameters=[estimator_yaml],
-             output='screen'),
+        Node(package='up_week3', executable='maze_explorer',
+             name='maze_explorer', output='screen',
+             parameters=[os.path.join(share, 'config', 'controller.yaml')]),
     ]
 
 
@@ -142,5 +154,10 @@ def generate_launch_description():
                               description='detector params (default: per lighting)'),
         DeclareLaunchArgument('spawn_delay', default_value='6.0',
                               description='seconds to wait before spawning the AUV'),
+        DeclareLaunchArgument('dropout', default_value='false'),
+        DeclareLaunchArgument('evaluate', default_value='false'),
+        DeclareLaunchArgument('evaluation_dir', default_value='/tmp/week3_results'),
+        DeclareLaunchArgument('run_id', default_value='manual'),
+        DeclareLaunchArgument('rviz', default_value='false'),
         OpaqueFunction(function=_setup),
     ])

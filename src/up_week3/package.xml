@@ -15,15 +15,24 @@
   <depend>sensor_msgs</depend>
   <depend>nav_msgs</depend>
   <depend>vision_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>libopencv-dev</depend>
   <depend>tf2_ros</depend>
   <depend>eigen</depend>
 
+  <exec_depend>rclpy</exec_depend>
+  <depend>rcl_interfaces</depend>
   <exec_depend>up_week1</exec_depend>
   <exec_depend>up_week2</exec_depend>
   <exec_depend>ros_gz_sim</exec_depend>
   <exec_depend>ros_gz_bridge</exec_depend>
   <exec_depend>ros_gz_interfaces</exec_depend>
   <exec_depend>rviz2</exec_depend>
+  <exec_depend>python3-matplotlib</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rosgraph_msgs</exec_depend>
 
   <export>
     <build_type>ament_cmake</build_type>

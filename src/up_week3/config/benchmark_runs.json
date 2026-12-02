@@ -1,0 +1,74 @@
+[
+  {
+    "run_id": "a_normal_1",
+    "maze": "a",
+    "lighting": "normal",
+    "x": -5.0,
+    "y": -5.0,
+    "yaw": 0.0,
+    "dropout": false
+  },
+  {
+    "run_id": "a_normal_2",
+    "maze": "a",
+    "lighting": "normal",
+    "x": -4.9,
+    "y": -5.0,
+    "yaw": 0.15,
+    "dropout": false
+  },
+  {
+    "run_id": "a_dim_1",
+    "maze": "a",
+    "lighting": "dim",
+    "x": -5.0,
+    "y": -5.0,
+    "yaw": 0.0,
+    "dropout": false
+  },
+  {
+    "run_id": "a_dim_2",
+    "maze": "a",
+    "lighting": "dim",
+    "x": -4.9,
+    "y": -5.0,
+    "yaw": 0.15,
+    "dropout": false
+  },
+  {
+    "run_id": "b_normal_1",
+    "maze": "b",
+    "lighting": "normal",
+    "x": -5.0,
+    "y": -5.0,
+    "yaw": 0.0,
+    "dropout": false
+  },
+  {
+    "run_id": "b_normal_2",
+    "maze": "b",
+    "lighting": "normal",
+    "x": -4.9,
+    "y": -5.0,
+    "yaw": 0.15,
+    "dropout": false
+  },
+  {
+    "run_id": "b_dim_1",
+    "maze": "b",
+    "lighting": "dim",
+    "x": -5.0,
+    "y": -5.0,
+    "yaw": 0.0,
+    "dropout": false
+  },
+  {
+    "run_id": "b_dim_2",
+    "maze": "b",
+    "lighting": "dim",
+    "x": -4.9,
+    "y": -5.0,
+    "yaw": 0.15,
+    "dropout": false
+  }
+]

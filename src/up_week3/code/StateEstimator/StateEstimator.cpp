@@ -106,7 +106,7 @@ void	StateEstimator::readParams(void)
 	this->_cfg.baseFrame = this->get_parameter("base_frame").as_string();
 	if (this->_cfg.rate <= 0.0)
 	{
-		RCLCPP_WARN(this->get_logger(), "rate gecersiz, 50 Hz kullaniliyor");
+		RCLCPP_WARN(this->get_logger(), "Invalid rate, using 50 Hz");
 		this->_cfg.rate = 50.0;
 	}
 	if (this->_cfg.calibTime < 0.0)
@@ -173,7 +173,7 @@ void	StateEstimator::connect(void)
 		std::chrono::duration<double>(1.0 / this->_cfg.rate),
 		std::bind(&StateEstimator::onTimer, this));
 	RCLCPP_INFO(this->get_logger(),
-		"state_estimator: %.0f Hz, use_mag=%d, use_accel=%d, kalibrasyon %.1f s",
+		"state_estimator: %.0f Hz, use_mag=%d, use_accel=%d, calibration %.1f s",
 		this->_cfg.rate, this->_cfg.useMag, this->_cfg.useAccel, this->_cfg.calibTime);
 }
 
@@ -199,7 +199,7 @@ void	StateEstimator::onImu(sensor_msgs::msg::Imu::SharedPtr msg)
 	if (!this->_imu.ok)
 	{
 		this->_imu.ok = true;
-		RCLCPP_INFO(this->get_logger(), "IMU verisi geri geldi, kullanilmaya devam ediliyor");
+		RCLCPP_INFO(this->get_logger(), "IMU data resumed");
 	}
 	if (this->_cal.active)
 	{
@@ -226,7 +226,7 @@ void	StateEstimator::onMag(sensor_msgs::msg::MagneticField::SharedPtr msg)
 	if (!this->_mag.ok)
 	{
 		this->_mag.ok = true;
-		RCLCPP_INFO(this->get_logger(), "manyetometre verisi geri geldi, kullanilmaya devam ediliyor");
+		RCLCPP_INFO(this->get_logger(), "Magnetometer data resumed");
 	}
 	if (!this->_cfg.useMag)
 		return ;
@@ -262,7 +262,7 @@ void	StateEstimator::onDvl(geometry_msgs::msg::TwistWithCovarianceStamped::Share
 	if (!this->_dvl.ok)
 	{
 		this->_dvl.ok = true;
-		RCLCPP_INFO(this->get_logger(), "DVL verisi geri geldi, kullanilmaya devam ediliyor");
+		RCLCPP_INFO(this->get_logger(), "DVL data resumed, velocity updates restored");
 	}
 	if (this->_cal.active)
 	{
@@ -377,13 +377,13 @@ void	StateEstimator::checkSensors(double t)
 	{
 		this->_imu.ok = false;
 		RCLCPP_WARN(this->get_logger(),
-			"IMU verisi %.1f s'dir yok, kestirim DVL ve manyetometreyle suruyor", this->_cfg.timeout);
+			"No IMU data for %.1f s, continuing with available measurements", this->_cfg.timeout);
 	}
 	if (this->_dvl.have && this->_dvl.ok && t - this->_dvl.last > this->_cfg.timeout)
 	{
 		this->_dvl.ok = false;
 		RCLCPP_WARN(this->get_logger(),
-			"DVL verisi %.1f s'dir yok, hiz duzeltmesi durdu, kestirim IMU ve manyetometreyle suruyor",
+			"No DVL data for %.1f s, velocity updates suspended",
 			this->_cfg.timeout);
 	}
 	if (this->_cfg.useMag && this->_mag.have && this->_mag.ok
@@ -391,7 +391,7 @@ void	StateEstimator::checkSensors(double t)
 	{
 		this->_mag.ok = false;
 		RCLCPP_WARN(this->get_logger(),
-			"manyetometre verisi %.1f s'dir yok, yaw duzeltmesi durdu, kestirim gyro ile suruyor",
+			"No magnetometer data for %.1f s, yaw correction suspended",
 			this->_cfg.timeout);
 	}
 }
@@ -427,7 +427,7 @@ void	StateEstimator::finishCalibration(double t)
 	this->_cal.active = false;
 	this->_ready = true;
 	RCLCPP_INFO(this->get_logger(),
-		"kalibrasyon tamam: gyro bias %.5f rad/s, DVL bias (%.4f, %.4f) m/s, ivme bias (%.4f, %.4f) m/s2",
+		"Calibration complete: gyro bias %.5f rad/s, DVL bias (%.4f, %.4f) m/s, accelerometer bias (%.4f, %.4f) m/s2",
 		bg, this->_dvlBiasX, this->_dvlBiasY, this->_accBiasX, this->_accBiasY);
 }
 
@@ -452,7 +452,7 @@ void	StateEstimator::onTimer(void)
 			this->_cal.active = true;
 			this->_cal.t0 = t;
 			RCLCPP_INFO(this->get_logger(),
-				"kalibrasyon basladi: arac %.1f s boyunca duragan olmali", this->_cfg.calibTime);
+				"Calibration started: keep the vehicle stationary for %.1f s", this->_cfg.calibTime);
 		}
 		return ;
 	}

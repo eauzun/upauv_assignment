@@ -6,11 +6,11 @@ range_sim:
 dvl_sim:
   ros__parameters:
     use_sim_time: true
-    ground_truth_topic: /ground_truth/odom
+    cmd_vel_topic: /cmd_vel
     rate: 10.0
-    noise_stddev: 0.01   # m/s, TODO: datasheet
-    bias_x: 0.005        # m/s, TODO: datasheet
-    bias_y: -0.003       # m/s, TODO: datasheet
+    noise_stddev: 0.01   # m/s, synthetic simulation setting
+    bias_x: 0.005        # m/s, synthetic simulation setting
+    bias_y: -0.003       # m/s, synthetic simulation setting
     enabled: true
     seed: 0
 

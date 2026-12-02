@@ -110,9 +110,9 @@ void	RawOdometry::onImu(sensor_msgs::msg::Imu::SharedPtr msg)
 	if (ok != this->_dvlOk && this->_haveDvl)
 	{
 		if (ok)
-			RCLCPP_INFO(this->get_logger(), "DVL verisi geri geldi");
+			RCLCPP_INFO(this->get_logger(), "DVL data resumed");
 		else
-			RCLCPP_WARN(this->get_logger(), "DVL verisi %.1f s'dir yok, hiz 0 varsayiliyor", this->_timeout);
+			RCLCPP_WARN(this->get_logger(), "No DVL data for %.1f s, assuming zero velocity", this->_timeout);
 		this->_dvlOk = ok;
 	}
 	vx = 0.0;

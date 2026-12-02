@@ -4,7 +4,7 @@
 # include <random>
 # include <string>
 # include "rclcpp/rclcpp.hpp"
-# include "nav_msgs/msg/odometry.hpp"
+# include "geometry_msgs/msg/twist.hpp"
 # include "geometry_msgs/msg/twist_with_covariance_stamped.hpp"
 
 class DvlSim : public rclcpp::Node
@@ -20,9 +20,11 @@ class DvlSim : public rclcpp::Node
 		void	readParams(void);
 		void	copyData(DvlSim const &src);
 		void	connect(void);
-		void	onTruth(nav_msgs::msg::Odometry::SharedPtr msg);
+		void	onCommand(const geometry_msgs::msg::Twist &msg);
+		void	publishVelocity(void);
 
-		rclcpp::Subscription<nav_msgs::msg::Odometry>::SharedPtr	_sub;
+		rclcpp::Subscription<geometry_msgs::msg::Twist>::SharedPtr	_sub;
+		rclcpp::TimerBase::SharedPtr	_timer;
 		rclcpp::Publisher<geometry_msgs::msg::TwistWithCovarianceStamped>::SharedPtr	_pub;
 		std::mt19937						_gen;
 		std::normal_distribution<double>	_noise;
@@ -31,10 +33,8 @@ class DvlSim : public rclcpp::Node
 		double		_sigma;
 		double		_biasX;
 		double		_biasY;
-		double		_prevX;
-		double		_prevY;
-		double		_prevT;
-		bool		_havePrev;
+		double		_commandX;
+		double		_commandY;
 		bool		_wasEnabled;
 };
 

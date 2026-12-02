@@ -1,0 +1,31 @@
+maze_explorer:
+  ros__parameters:
+    use_sim_time: true
+    forward_speed: 0.28
+    turn_speed: 0.60
+    safety_distance: 0.10
+    input_timeout: 0.50
+    lookahead: 0.45
+    heading_kp: 1.8
+    target_kp: 0.65
+    target_distance: 1.0
+    distance_tolerance: 0.20
+    center_tolerance: 0.08
+    hold_duration: 5.0
+    target_timeout: 0.60
+    bottom_clearance: 0.30
+    reacquire_timeout: 8.0
+    lateral_gain: 0.6
+    lateral_limit: 0.12
+    lateral_range: 1.0
+    lateral_deadband: 0.02
+    safety_horizon: 0.6
+    recovery_speed: 0.06
+    sweep_speed: 0.4
+    approach_gain: 0.3
+    approach_speed: 0.12
+    reverse_speed: 0.08
+    search_amplitude: 0.4
+    search_frequency: 1.4
+    search_gain: 1.5
+    search_speed: 0.3

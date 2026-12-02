@@ -15,7 +15,7 @@
         </inertia>
       </inertial>
 
-      <!-- Carpisma zarfi: govde + iticiler (0.54 x 0.47 x 0.25 m) -->
+      <!-- Collision envelope: hull and thrusters (0.54 x 0.47 x 0.25 m) -->
       <collision name="main_collision">
         <pose>0 0 -0.02 0 0 0</pose>
         <geometry><box><size>0.54 0.47 0.25</size></box></geometry>
@@ -24,7 +24,7 @@
         </surface>
       </collision>
 
-      <!-- ===== Altigen govde: 3 kutu, 0/60/120 derece (yaricap 0.12 m) ===== -->
+      <!-- ===== Hexagonal hull: three boxes at 0, 60, and 120 degrees (0.12 m radius) ===== -->
       <visual name="hull_0">
         <geometry><box><size>0.46 0.12 0.2078</size></box></geometry>
         <material><ambient>0.32 0.36 0.30 1</ambient><diffuse>0.38 0.42 0.35 1</diffuse></material>
@@ -40,7 +40,7 @@
         <material><ambient>0.35 0.39 0.33 1</ambient><diffuse>0.40 0.45 0.37 1</diffuse></material>
       </visual>
 
-      <!-- ===== On cam ve kamera yuvasi ===== -->
+      <!-- ===== Front window and camera housing ===== -->
       <visual name="camera_housing">
         <pose>0.23 0 0 0 1.5708 0</pose>
         <geometry><cylinder><radius>0.045</radius><length>0.04</length></cylinder></geometry>
@@ -52,14 +52,14 @@
         <material><ambient>0.6 0.8 0.9 0.35</ambient><diffuse>0.7 0.85 0.95 0.35</diffuse></material>
       </visual>
 
-      <!-- ===== DVL govdesi (sensor yok, hiz olcumu dvl_sim dugumunde uretilir) ===== -->
+      <!-- ===== DVL housing. The dvl_sim node generates the velocity measurement. ===== -->
       <visual name="dvl_body">
         <pose>-0.08 0 -0.12 0 0 0</pose>
         <geometry><cylinder><radius>0.055</radius><length>0.04</length></cylinder></geometry>
         <material><ambient>0.12 0.12 0.15 1</ambient><diffuse>0.18 0.18 0.22 1</diffuse></material>
       </visual>
 
-      <!-- ===== Akustik sensor govdeleri (on, sol, sag, alt) ===== -->
+      <!-- ===== Acoustic sensor housings (front, left, right, bottom) ===== -->
       <visual name="acoustic_front_vis">
         <pose>0.255 0 -0.1 0 1.5708 0</pose>
         <geometry><cylinder><radius>0.015</radius><length>0.03</length></cylinder></geometry>
@@ -81,21 +81,21 @@
         <material><ambient>0.65 0.67 0.70 1</ambient><diffuse>0.75 0.77 0.80 1</diffuse></material>
       </visual>
 
-      <!-- ===== 4 yatay itici (X dizilimi, +y = sol) ===== -->
+      <!-- ===== Four horizontal thrusters (X configuration, +y points left) ===== -->
       <visual name="thruster_fl"><pose>0.18 0.17 -0.02 0 1.5708 -0.7854</pose><geometry><cylinder><radius>0.045</radius><length>0.09</length></cylinder></geometry><material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.15 0.15 0.15 1</diffuse></material></visual>
       <visual name="thruster_fr"><pose>0.18 -0.17 -0.02 0 1.5708 0.7854</pose><geometry><cylinder><radius>0.045</radius><length>0.09</length></cylinder></geometry><material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.15 0.15 0.15 1</diffuse></material></visual>
       <visual name="thruster_rl"><pose>-0.18 0.17 -0.02 0 1.5708 0.7854</pose><geometry><cylinder><radius>0.045</radius><length>0.09</length></cylinder></geometry><material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.15 0.15 0.15 1</diffuse></material></visual>
       <visual name="thruster_rr"><pose>-0.18 -0.17 -0.02 0 1.5708 -0.7854</pose><geometry><cylinder><radius>0.045</radius><length>0.09</length></cylinder></geometry><material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.15 0.15 0.15 1</diffuse></material></visual>
 
-      <!-- ===== 4 dikey itici ===== -->
+      <!-- ===== Four vertical thrusters ===== -->
       <visual name="v_thruster_fl"><pose>0.14 0.105 0.08 0 0 0</pose><geometry><cylinder><radius>0.035</radius><length>0.05</length></cylinder></geometry><material><ambient>0.8 0.65 0.1 1</ambient><diffuse>0.9 0.75 0.1 1</diffuse></material></visual>
       <visual name="v_thruster_fr"><pose>0.14 -0.105 0.08 0 0 0</pose><geometry><cylinder><radius>0.035</radius><length>0.05</length></cylinder></geometry><material><ambient>0.8 0.65 0.1 1</ambient><diffuse>0.9 0.75 0.1 1</diffuse></material></visual>
       <visual name="v_thruster_rl"><pose>-0.14 0.105 0.08 0 0 0</pose><geometry><cylinder><radius>0.035</radius><length>0.05</length></cylinder></geometry><material><ambient>0.8 0.65 0.1 1</ambient><diffuse>0.9 0.75 0.1 1</diffuse></material></visual>
       <visual name="v_thruster_rr"><pose>-0.14 -0.105 0.08 0 0 0</pose><geometry><cylinder><radius>0.035</radius><length>0.05</length></cylinder></geometry><material><ambient>0.8 0.65 0.1 1</ambient><diffuse>0.9 0.75 0.1 1</diffuse></material></visual>
 
-      <!-- ================= SENSORLER ================= -->
+      <!-- ================= SENSORS ================= -->
 
-      <!-- Kamera: 640x480, 10 Hz -->
+      <!-- Camera: 640x480, 10 Hz -->
       <sensor name="front_camera" type="camera">
         <pose>0.265 0 0 0 0 0</pose>
         <update_rate>10</update_rate>
@@ -109,8 +109,23 @@
         </camera>
       </sensor>
 
-      <!-- IMU: fuzyonda SADECE angular_velocity ve ivme kullan, orientation'i kullanma (gercek yaw). -->
-      <!-- TODO: gurultu ve bias degerlerini BNO085 datasheet'inden guncelle -->
+      <!-- Horizontal proximity range ring for mapping and swept-footprint safety.
+           Added sensor: no prior world geometry is used by exploration. -->
+      <sensor name="navigation_range_ring" type="gpu_lidar">
+        <pose>0 0 0.18 0 0 0</pose>
+        <update_rate>10</update_rate><always_on>true</always_on>
+        <topic>/navigation/scan</topic>
+        <lidar>
+          <scan><horizontal><samples>360</samples><resolution>1</resolution>
+            <min_angle>-3.141592653589793</min_angle><max_angle>3.141592653589793</max_angle>
+          </horizontal></scan>
+          <range><min>0.05</min><max>8.0</max><resolution>0.01</resolution></range>
+          <noise><type>gaussian</type><mean>0</mean><stddev>0.01</stddev></noise>
+        </lidar>
+      </sensor>
+
+      <!-- IMU: The estimator uses angular velocity and linear acceleration. The orientation field contains the true yaw. -->
+      <!-- Synthetic noise/bias values; not verified hardware specifications. -->
       <sensor name="imu_sensor" type="imu">
         <pose>0 0 0 0 0 0</pose>
         <update_rate>50</update_rate>
@@ -134,8 +149,8 @@
         </imu>
       </sensor>
 
-      <!-- Degz akustik mesafe sensoru: hassas mod 0.02-3.0 m, 25 derece koni (5 isin) -->
-      <!-- Genel mod icin: min 0.05, max 6.0. TODO: stddev'i datasheet'ten guncelle -->
+      <!-- Degz acoustic range sensor: precision mode, 0.02-8.0 m, 25-degree cone (five rays) -->
+      <!-- Synthetic acoustic-range approximation; not a verified hardware specification. -->
       <sensor name="acoustic_front" type="gpu_lidar">
         <pose>0.272 0 -0.1 0 0 0</pose>
         <update_rate>15</update_rate>
@@ -146,7 +161,7 @@
             <horizontal><samples>5</samples><resolution>1</resolution><min_angle>-0.2182</min_angle><max_angle>0.2182</max_angle></horizontal>
             <vertical><samples>1</samples><resolution>1</resolution><min_angle>0</min_angle><max_angle>0</max_angle></vertical>
           </scan>
-          <range><min>0.02</min><max>3.0</max><resolution>0.01</resolution></range>
+          <range><min>0.02</min><max>8.0</max><resolution>0.01</resolution></range>
           <noise><type>gaussian</type><mean>0.0</mean><stddev>0.01</stddev></noise>
         </lidar>
       </sensor>
@@ -161,7 +176,7 @@
             <horizontal><samples>5</samples><resolution>1</resolution><min_angle>-0.2182</min_angle><max_angle>0.2182</max_angle></horizontal>
             <vertical><samples>1</samples><resolution>1</resolution><min_angle>0</min_angle><max_angle>0</max_angle></vertical>
           </scan>
-          <range><min>0.02</min><max>3.0</max><resolution>0.01</resolution></range>
+          <range><min>0.02</min><max>8.0</max><resolution>0.01</resolution></range>
           <noise><type>gaussian</type><mean>0.0</mean><stddev>0.01</stddev></noise>
         </lidar>
       </sensor>
@@ -176,12 +191,12 @@
             <horizontal><samples>5</samples><resolution>1</resolution><min_angle>-0.2182</min_angle><max_angle>0.2182</max_angle></horizontal>
             <vertical><samples>1</samples><resolution>1</resolution><min_angle>0</min_angle><max_angle>0</max_angle></vertical>
           </scan>
-          <range><min>0.02</min><max>3.0</max><resolution>0.01</resolution></range>
+          <range><min>0.02</min><max>8.0</max><resolution>0.01</resolution></range>
           <noise><type>gaussian</type><mean>0.0</mean><stddev>0.01</stddev></noise>
         </lidar>
       </sensor>
 
-      <!-- Alt sensor: irtifa olcumu (asagi bakar) -->
+      <!-- Downward-facing sensor for altitude measurements -->
       <sensor name="acoustic_bottom" type="gpu_lidar">
         <pose>0.12 0 -0.136 0 1.5708 0</pose>
         <update_rate>15</update_rate>
@@ -192,12 +207,12 @@
             <horizontal><samples>5</samples><resolution>1</resolution><min_angle>-0.2182</min_angle><max_angle>0.2182</max_angle></horizontal>
             <vertical><samples>1</samples><resolution>1</resolution><min_angle>0</min_angle><max_angle>0</max_angle></vertical>
           </scan>
-          <range><min>0.02</min><max>3.0</max><resolution>0.01</resolution></range>
+          <range><min>0.02</min><max>8.0</max><resolution>0.01</resolution></range>
           <noise><type>gaussian</type><mean>0.0</mean><stddev>0.01</stddev></noise>
         </lidar>
       </sensor>
 
-      <!-- Manyetometre (BNO085 9 eksenli IMU'nun parcasi): mutlak yaw icin. TODO: gurultu datasheet'ten -->
+      <!-- Magnetometer (part of the BNO085 nine-axis IMU) for absolute yaw. Synthetic noise, not a verified hardware specification. -->
       <sensor name="magnetometer" type="magnetometer">
         <pose>0 0 0 0 0 0</pose>
         <update_rate>50</update_rate>
@@ -210,7 +225,7 @@
         </magnetometer>
       </sensor>
 
-      <!-- Temas sensoru: SADECE degerlendirme araci kullanir -->
+      <!-- Contact sensor for evaluation only -->
       <sensor name="contact_sensor" type="contact">
         <always_on>true</always_on>
         <update_rate>20</update_rate>
@@ -219,13 +234,13 @@
       </sensor>
     </link>
 
-    <!-- Hiz komutu: /model/auv_hex/cmd_vel (Twist), bridge ile /cmd_vel'e baglanir -->
+    <!-- Velocity command: /cmd_vel is bridged to /model/auv_hex/cmd_vel (Twist). -->
     <plugin filename="ignition-gazebo-velocity-control-system" name="ignition::gazebo::systems::VelocityControl">
       <initial_linear>0 0 0</initial_linear>
       <initial_angular>0 0 0</initial_angular>
     </plugin>
 
-    <!-- Ground truth: SADECE degerlendirme araci ve gorsellestirme -->
+    <!-- Ground truth for evaluation and visualization only -->
     <plugin filename="ignition-gazebo-odometry-publisher-system" name="ignition::gazebo::systems::OdometryPublisher">
       <odom_frame>world</odom_frame>
       <robot_base_frame>base_link</robot_base_frame>
