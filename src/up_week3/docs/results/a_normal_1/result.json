@@ -1,0 +1,50 @@
+{
+  "run_id": "a_normal_1",
+  "maze": "a",
+  "lighting": "normal",
+  "origin": [
+    -5.0,
+    -5.0,
+    0.0
+  ],
+  "reason": "complete",
+  "evaluation_version": 2,
+  "hold_method": "continuous truth geometry with FOV/occlusion check; detector freshness reported separately",
+  "reported_complete": true,
+  "success": true,
+  "complete_time_sim_s": 161.528,
+  "completion_verified_hold_s": 6.372000000000014,
+  "max_valid_hold_s": 6.732000000000028,
+  "path_length_m": 33.157871073803854,
+  "collision_count": 0,
+  "collision_contact_episodes": 0,
+  "collision_geometry_episodes": 0,
+  "collision_count_method": "union of contact/SAT entry timestamps, merged within 0.25 s; brief gaps may merge contacts",
+  "contact_publisher_present": true,
+  "filtered": {
+    "samples": 4241,
+    "position_rmse_m": 0.04815705525149003,
+    "final_position_error_m": 0.07021508506052392,
+    "final_yaw_error_rad": -0.003320643133883104,
+    "last_matched_time": 161.512
+  },
+  "raw": {
+    "samples": 4381,
+    "position_rmse_m": 0.9961657524930194,
+    "final_position_error_m": 1.89529834095514,
+    "final_yaw_error_rad": 0.31762389208148106,
+    "last_matched_time": 161.512
+  },
+  "failure": null,
+  "final_target_distance_m": 1.1917032890444632,
+  "final_projected_center_error": 0.07242479131226981,
+  "final_detected_center_error": 0.0765625,
+  "end_time_sim_s": 161.528,
+  "dvl_events": [],
+  "dropout_windows": [],
+  "criteria": {
+    "zero_collisions": true,
+    "fusion_better": true,
+    "final_position_below_3_percent": true
+  }
+}

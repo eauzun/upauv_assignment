@@ -13,7 +13,7 @@ const Parameter Parameters[]={
  {"lookahead",.45,.25,.8},{"heading_kp",1.8,.1,4.},
  {"target_kp",.65,.1,2.},{"target_distance",1.,.8,1.2},
  {"distance_tolerance",.20,.05,.25},{"center_tolerance",.08,.02,.1},
- {"hold_duration",5.,5.,20.},{"target_timeout",.6,.2,2.},
+ {"hold_duration",5.,5.,20.},{"target_timeout",1.5,.2,2.},
  {"bottom_clearance",.30,.1,.7},{"reacquire_timeout",8.,1.,20.},
  {"lateral_gain",.6,0.,2.},{"lateral_limit",.12,.01,.2},{"lateral_range",1.,.5,1.5},
  {"lateral_deadband",.02,0.,.1},{"safety_horizon",.6,.2,1.5},{"recovery_speed",.06,.01,.12},
@@ -39,7 +39,7 @@ MazeExplorer::MazeExplorer():rclcpp::Node("maze_explorer") {
  _scanSub=create_subscription<sensor_msgs::msg::LaserScan>("/navigation/scan",rclcpp::SensorDataQoS(),[this](const sensor_msgs::msg::LaserScan &m){scan(m);});
  _frontSub=create_subscription<sensor_msgs::msg::Range>("/acoustic/front_range",rclcpp::SensorDataQoS(),[this](const sensor_msgs::msg::Range &m){_front=m.range;_frontTime=stamp(m.header.stamp);});
  _bottomSub=create_subscription<sensor_msgs::msg::Range>("/acoustic/bottom_range",rclcpp::SensorDataQoS(),[this](const sensor_msgs::msg::Range &m){_bottom=m.range;_bottomTime=stamp(m.header.stamp);});
- _targetSub=create_subscription<vision_msgs::msg::Detection2DArray>("/vision/detections",10,[this](const vision_msgs::msg::Detection2DArray &m){target(m);});
+ _targetSub=create_subscription<vision_msgs::msg::Detection2DArray>("/vision/detections",rclcpp::QoS(10).reliable(),[this](const vision_msgs::msg::Detection2DArray &m){target(m);});
  _timer=create_wall_timer(std::chrono::milliseconds(50),[this](){control();});
  _diagnosticTimer=create_wall_timer(std::chrono::seconds(1),[this](){diagnostics();});
  status("WAIT_SENSORS");
@@ -64,10 +64,11 @@ void MazeExplorer::odometry(const nav_msgs::msg::Odometry &m){
  double t=stamp(m.header.stamp);
  if(t==_odomTime)return; // A wall timer can republish frozen simulation stamps.
  _odomWall=std::chrono::steady_clock::now();
- if(t<_odomTime){_navigation=navigation::Navigation();_tracker=navigation::TargetTracker();_history.clear();_path.poses.clear();_scanTime=-1e9;_mapTime=-1e9;_frontTime=-1e9;_bottomTime=-1e9;_complete=false;std_msgs::msg::Bool reset;_completePub->publish(reset);}
+ if(t<_odomTime){_navigation=navigation::Navigation();_tracker=navigation::TargetTracker();_history.clear();_pendingTargets.clear();_path.poses.clear();_scanTime=-1e9;_mapTime=-1e9;_frontTime=-1e9;_bottomTime=-1e9;_complete=false;std_msgs::msg::Bool reset;_completePub->publish(reset);}
  const auto &q=m.pose.pose.orientation;
  _pose={m.pose.pose.position.x,m.pose.pose.position.y,std::atan2(2*(q.w*q.z+q.x*q.y),1-2*(q.y*q.y+q.z*q.z))};
  _odomTime=t;_history.push_back({t,_pose});while(!_history.empty()&&t-_history.front().time>2)_history.pop_front();
+ processTargets();
  bool append=_path.poses.empty();
  if(!append){const auto&p=_path.poses.back().pose.position;append=std::hypot(_pose.x-p.x,_pose.y-p.y)>.1;}
  if(append){geometry_msgs::msg::PoseStamped p;p.header=m.header;p.pose=m.pose.pose;_path.header=m.header;_path.poses.push_back(p);_pathPub->publish(_path);}
@@ -92,12 +93,35 @@ void MazeExplorer::scan(const sensor_msgs::msg::LaserScan &m){
  _scanWall=std::chrono::steady_clock::now();
 }
 void MazeExplorer::target(const vision_msgs::msg::Detection2DArray &m){
- if(m.detections.empty()){_tracker.missing();return;}
- const auto &b=m.detections.front().bbox;
- if(!std::isfinite(b.center.position.x)||!std::isfinite(b.size_y)||b.size_y<=0){_tracker.missing();return;}
- double x=(b.center.position.x-320.)/320.;
- double distance=.48*(320./std::tan(1.22/2))/b.size_y;
- _tracker.observe(x,distance,stamp(m.header.stamp),_pose.yaw);
+ _targetCallbackTime=seconds();_targetStamp=stamp(m.header.stamp);
+ _pendingTargets.push_back(m);
+ while(_pendingTargets.size()>20)_pendingTargets.pop_front();
+ processTargets();
+}
+void MazeExplorer::processTargets(){
+ if(_history.empty()){_targetReason="waiting for odometry";return;}
+ while(!_pendingTargets.empty()){
+  const auto &m=_pendingTargets.front();double t=stamp(m.header.stamp);
+  // ROS callbacks for the image and matching odometry can arrive out of order.
+  // Wait for that odometry instead of silently discarding a valid detection.
+  if(t>_odomTime){_targetReason="waiting for matching odometry";return;}
+  auto sample=std::min_element(_history.begin(),_history.end(),[t](const Sample&a,const Sample&b){return std::abs(a.time-t)<std::abs(b.time-t);});
+  if(std::abs(sample->time-t)>.10){
+   _targetReason="stamp mismatch gap="+std::to_string(std::abs(sample->time-t));
+  }else if(m.detections.empty()){
+   _tracker.missing();_targetReason="empty detection";
+  }else{
+   const auto &b=m.detections.front().bbox;
+   if(!std::isfinite(b.center.position.x)||!std::isfinite(b.size_y)||b.size_y<=0){
+    _tracker.missing();_targetReason="invalid bounding box";
+   }else{
+    double x=(b.center.position.x-320.)/320.;
+    double distance=.48*(320./std::tan(1.22/2))/b.size_y;
+    _tracker.observe(x,distance,t,sample->pose.yaw);_targetReason="accepted";
+   }
+  }
+  _pendingTargets.pop_front();
+ }
 }
 navigation::Settings MazeExplorer::navigationSettings()const{
  navigation::Settings s;s.speed=param("forward_speed");s.turn=param("turn_speed");s.clearance=param("safety_distance");s.lookahead=param("lookahead");s.headingGain=param("heading_kp");
@@ -153,7 +177,11 @@ void MazeExplorer::diagnostics(){
   <<" scan_callback_age="<<(t-_receivedScanTime)
   <<" bottom="<<_bottom<<" bottom_age="<<(t-_bottomTime)
   <<" scan_wall_age="<<std::chrono::duration<double>(std::chrono::steady_clock::now()-_scanWall).count()
-  <<" scan="<<_scanReason;
+  <<" scan="<<_scanReason
+  <<" front="<<_front<<" front_age="<<(t-_frontTime)
+  <<_tracker.diagnostics(t)
+  <<" detection_callback_age="<<(t-_targetCallbackTime)
+  <<" detection_stamp_age="<<(t-_targetStamp)<<" detection="<<_targetReason;
  std_msgs::msg::String m;m.data=out.str();_statePub->publish(m);
  RCLCPP_INFO(get_logger(),"%s",m.data.c_str());
 }

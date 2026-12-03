@@ -1,0 +1,24 @@
+{
+  "runs": 8,
+  "success_rate": 1.0,
+  "total_collisions": 0,
+  "note": "Missing runs are not treated as successful; dropout runs should be analyzed separately.",
+  "by_maze_lighting": {
+    "a_normal": {
+      "runs": 2,
+      "success_rate": 1.0
+    },
+    "a_dim": {
+      "runs": 2,
+      "success_rate": 1.0
+    },
+    "b_normal": {
+      "runs": 2,
+      "success_rate": 1.0
+    },
+    "b_dim": {
+      "runs": 2,
+      "success_rate": 1.0
+    }
+  }
+}

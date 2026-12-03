@@ -12,7 +12,7 @@ maze_explorer:
     distance_tolerance: 0.20
     center_tolerance: 0.08
     hold_duration: 5.0
-    target_timeout: 0.60
+    target_timeout: 1.50
     bottom_clearance: 0.30
     reacquire_timeout: 8.0
     lateral_gain: 0.6

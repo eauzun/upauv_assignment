@@ -113,9 +113,16 @@ exhaustion; `EXPLORED_NO_TARGET` is a failed search, not completion. Both simula
 stamp freshness and steady-clock progress gate control.
 
 Week 2 detections acquire target tracking. Panel image height estimates range;
-front range must agree before completion. Short losses stop approach and scan
+front range must agree before completion. Images are paired with estimated
+odometry at their acquisition timestamps to compensate heading changes.
+Image input uses reliable depth 5; detection input uses reliable depth 10.
+Debug images use best effort depth 1. The final benchmark uses these settings and the 1.5 s target timeout.
+Delivery remains host/load dependent; status diagnostics report callback and image ages. Short losses stop approach and scan
 around the last image-derived bearing; only after `reacquire_timeout` does the
-controller resume exploration. Missing images reset the continuous hold timer.
+controller resume exploration. An explicit missing detection or an image older than `target_timeout` (1.5 s)
+resets the hold timer. Bounded delivery gaps retain the hold while front range
+and heading remain valid; completion requires a fresh image spanning the end
+of the five-second interval.
 Completion requires configured centering and distance tolerances for at least
 five continuous seconds, then zero commands and latched `/mission/complete=true`.
 No target world coordinate is used by this logic. Loops/coverage can still be
@@ -208,11 +215,46 @@ python3 -m unittest discover -s src/up_week3/tests -p 'test_metrics.py' -v
 python3 src/up_week3/tests/run_navigation_tests.py
 ```
 
-See [delivery checklist](docs/delivery_checklist.md) and [draft report](docs/report.md).
-Real eight-run results, the dropout plots, screenshots, demo, accessible repository
-URL and delivery commit/tag are still required; these are not claimed complete.
-The user observed a successful latest run, but no complete updated benchmark set
-has yet been recorded with this evaluator.
+See [delivery checklist](docs/delivery_checklist.md) and [Türkçe teknik rapor (PDF)](docs/Hafta_3_Teknik_Rapor.pdf).
+The eight baseline Gazebo runs are now archived in `docs/results/`: 8/8 success,
+zero collision episodes, every filtered RMSE below raw and every final position
+error below 3% of traveled length. Mean run time is 160.65 sim seconds. The separately verified DVL experiment cut publishing for 60–65 sim seconds,
+logged timeout and recovery, and completed without collisions. Its filtered
+position RMSE before/during/after the cut was 0.0249/0.0329/0.0408 m; raw was
+0.2702/0.6247/1.1880 m. See `docs/results/dropout` for metrics, graph and event log.
+The final measurement set is `20261203_175242`: 8/8 baseline successes, zero
+collisions, mean per-run filtered/raw position RMSE 0.0613/1.0465 m. The worst
+filtered final error/path ratio is 0.282%. The separate DVL run completed in
+171.232 simulation seconds with zero collisions and verified 60–65 s interruption.
+
+### Report, data and previous-week compatibility
+
+- [Turkish technical report, 3-page PDF](docs/Hafta_3_Teknik_Rapor.pdf)
+- [Complete test metrics CSV: 8 baseline + 1 separate dropout](docs/hafta3_test_metrikleri.csv)
+- [DVL before/during/after metrics CSV](docs/hafta3_dvl_kesinti_metrikleri.csv)
+- [Baseline vector charts](docs/figures/hafta3_baseline_grafik.svg) and
+  [dropout vector charts](docs/figures/hafta3_dropout_grafik.svg). The same folder
+  contains full path/error CSV data; the dropout error panel displays 55–70 s.
+
+The report details each sensor's consumer and purpose, EKF state/model,
+calibration, occupancy-grid updates, frontier/Dijkstra planning, lookahead,
+footprint safety, visual reacquisition and the completion hold. Left/right scalar
+Range outputs are retained; active lateral/surrounding checks use ring beams.
+Contact and ground truth are evaluation-only inputs.
+
+`heartbeat_publisher`, `heartbeat_subscriber`, `camera_monitor` and
+`red_target_detector` still run from their original packages. `/up/heartbeat`,
+`/camera/image_raw`, `/vision/detections`, `/vision/target_detected`,
+`/vision/target_offset` and `/vision/debug_image` remain available. Offset is
+published only when a target is detected. The optional host visual helper prints
+previous-week node logs and sensor warnings, retains the complete `launch.log`,
+and writes `previous_weeks.log`. It announces `MISSION COMPLETE: True` while
+leaving Gazebo/RViz open until Ctrl+C. No second ROS launch should run alongside it.
+The benchmark helper restarts the container between runs and preserves each log.
+
+Two screenshots (maze A and RViz) are included in `docs/screenshots`. Complete
+the separate four-screenshot evidence set and narrated 6–10 minute demo before
+submission; near-red rejection and live parameter changes should be shown there.
 
 Sources: ROS 2 Humble and Gazebo Fortress official documentation; Brian Yamauchi,
 *A Frontier-Based Approach for Autonomous Exploration* (CIRA 1997); R. Craig

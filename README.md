@@ -224,5 +224,36 @@ ros2 param set /red_target_detector min_area -5.0         # rejected
 
 ## Week 3
 
-See [the Week 3 package documentation](src/up_week3/README.md) for setup, architecture,
-sensor noise, parameter tables, maze plans, evaluation and delivery status.
+Autonomous AUV maze exploration, custom EKF sensor fusion and visual target tracking.
+Ubuntu 22.04 / ROS 2 Humble / Gazebo Fortress; previous-week nodes and interfaces
+are preserved and started by the same launch.
+
+```bash
+source /opt/ros/humble/setup.bash
+colcon build --symlink-install
+source install/setup.bash
+ros2 launch up_week3 week3.launch.py maze:=a lighting:=normal evaluate:=true rviz:=true
+```
+
+Use `maze:=b`, `lighting:=dim` and `x/y/yaw` arguments without changing code.
+
+- [Week 3 README: setup, sensors, EKF, algorithm, parameters and maze plans](src/up_week3/README.md)
+- [Turkish technical report (PDF)](src/up_week3/docs/Hafta_3_Teknik_Rapor.pdf)
+- [Complete test metrics (CSV)](src/up_week3/docs/hafta3_test_metrikleri.csv)
+- [DVL interruption metrics (CSV)](src/up_week3/docs/hafta3_dvl_kesinti_metrikleri.csv)
+- [Recorded results and graphs](src/up_week3/docs/results)
+- [Delivery evidence checklist](src/up_week3/docs/delivery_checklist.md)
+
+Final recorded run set `20261203_175242`: **8/8 baseline successes, zero collisions**,
+mean completion time 160.65 simulation seconds. Mean per-run position RMSE:
+EKF 0.0613 m, raw odometry 1.0465 m. Every run meets the <3% final-error/path
+criterion. A separate verified five-second DVL interruption run also succeeded.
+Ground truth is restricted to evaluation and visualization.
+
+Optional Docker host helpers: `python3 outputs/visual_session.py` for a clean
+visual run, `python3 outputs/visual_session.py --status` for interface/delivery
+status, and `python3 outputs/run_week3_benchmarks.py` for all eight baselines plus
+the separate DVL experiment. These helpers target container `upauv-perf` and
+restart it; the ROS launch itself does not depend on Docker or host-specific paths.
+The visual helper preserves and displays previous-week node messages and mission
+completion. The report discloses OpenAI Codex assistance.

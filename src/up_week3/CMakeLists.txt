@@ -48,7 +48,7 @@ target_link_libraries(maze_explorer navigation_core)
 
 install(TARGETS range_sim dvl_sim raw_odometry state_estimator maze_explorer
   DESTINATION lib/${PROJECT_NAME})
-install(PROGRAMS eval/evaluate_run.py eval/sensor_dropout.py eval/plot_results.py
+install(PROGRAMS eval/evaluate_run.py eval/sensor_dropout.py eval/plot_results.py eval/recheck_hold.py
   DESTINATION lib/${PROJECT_NAME})
 install(FILES eval/metrics.py DESTINATION lib/${PROJECT_NAME})
 install(FILES README.md DESTINATION share/${PROJECT_NAME})

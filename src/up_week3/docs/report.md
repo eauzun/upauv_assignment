@@ -1,4 +1,4 @@
-# Week 3 technical report — draft, measurements pending
+# Week 3 technical report — measured baseline and dropout results
 
 ## System and design decisions
 
@@ -63,9 +63,19 @@ world geometry are available to the controller.
 
 ## Measurement method and actual results
 
-**The final benchmark has not been executed with this evaluator. No final success
-rate, collision claim or RMSE improvement is asserted below.** The user observed
-one successful latest run, but that is not a substitute for the required matrix.
+The eight real Gazebo baseline runs completed successfully: **8/8 (100%)**, zero
+collision episodes, mean completion time 160.65 simulation seconds. Mean per-run
+position RMSE was 0.0613 m for fusion and 1.0465 m for raw odometry. Every run had
+lower fusion RMSE and final position error below 3% of traveled distance (worst
+ratio: 0.282%). These results describe this eight-run set, not a general guarantee.
+The archived machine-readable results and plots are in `docs/results/`.
+The final run set is `20261203_175242`; earlier measurements are superseded.
+
+A separate verified DVL experiment disabled the source at simulation time 60.000 s
+and restored it at 65.000 s (five seconds). The estimator warned after two seconds,
+continued with its other inputs and automatically resumed velocity corrections.
+The run completed at 171.232 s with zero collisions. The earlier failed helper run
+was excluded and preserved in diagnostics, not counted as a fault test.
 
 The baseline plan contains two normal and two dim runs for each maze. Repetitions
 vary initial position/yaw. The evaluator uses launch origin and timestamp
@@ -79,20 +89,34 @@ simulation seconds; parameter events identify the actual interruption window.
 
 | Run | Success | Time | Collisions | True path | Filtered/raw RMSE | Final position/yaw | Target range/offset |
 |---|---|---|---|---|---|---|---|
-| a_normal_1 | pending | pending | pending | pending | pending | pending | pending |
-| a_normal_2 | pending | pending | pending | pending | pending | pending | pending |
-| a_dim_1 | pending | pending | pending | pending | pending | pending | pending |
-| a_dim_2 | pending | pending | pending | pending | pending | pending | pending |
-| b_normal_1 | pending | pending | pending | pending | pending | pending | pending |
-| b_normal_2 | pending | pending | pending | pending | pending | pending | pending |
-| b_dim_1 | pending | pending | pending | pending | pending | pending | pending |
-| b_dim_2 | pending | pending | pending | pending | pending | pending | pending |
+| a_normal_1 | yes | 161.528 s | 0 | 33.16 m | 0.048/0.996 m | 0.070 m / -0.0033 rad | 1.192 m / 0.072 |
+| a_normal_2 | yes | 173.136 s | 0 | 35.54 m | 0.054/1.210 m | 0.050 m / -0.0006 rad | 1.183 m / 0.070 |
+| a_dim_1 | yes | 164.772 s | 0 | 36.09 m | 0.053/1.726 m | 0.099 m / -0.0003 rad | 1.180 m / 0.073 |
+| a_dim_2 | yes | 171.976 s | 0 | 35.92 m | 0.049/1.463 m | 0.089 m / -0.0013 rad | 1.180 m / 0.072 |
+| b_normal_1 | yes | 157.456 s | 0 | 32.38 m | 0.062/0.873 m | 0.054 m / 0.0012 rad | 1.189 m / 0.075 |
+| b_normal_2 | yes | 146.120 s | 0 | 32.27 m | 0.043/0.728 m | 0.043 m / 0.0022 rad | 1.184 m / 0.073 |
+| b_dim_1 | yes | 148.448 s | 0 | 32.97 m | 0.067/1.028 m | 0.043 m / 0.0001 rad | 1.186 m / 0.074 |
+| b_dim_2 | yes | 161.776 s | 0 | 32.67 m | 0.114/0.349 m | 0.092 m / -0.0001 rad | 1.185 m / 0.074 |
 
-After running, insert summary.csv values and the comparison plots; discuss the
->=80% success target, zero contacts, fusion-vs-raw RMSE, and final drift below 3%
-of traveled length. Add the dropout before/during/after error windows. Native
-geometric tests cover both mazes and pass eight cases, but use ideal odometry and
-geometric vision, so they are not counted as assignment performance measurements.
+The baseline meets all listed performance targets in this run set. The valid
+DVL test's five-second windows gave the following position RMSE values:
+
+| Window | Fusion RMSE [m] | Raw RMSE [m] |
+|---|---:|---:|
+| 55–60 s, before cut | 0.0249 | 0.2702 |
+| 60–65 s, DVL absent | 0.0329 | 0.6247 |
+| 65–70 s, after recovery | 0.0408 | 1.1880 |
+
+Fusion's error increased during the outage and stabilized after velocity updates
+resumed. It did not immediately return to its earlier position error: no absolute
+position measurement is available to remove accumulated displacement. Raw odometry
+assumes zero velocity after its two-second timeout, losing traveled distance.
+These windows come from one noisy trial, not matched counterfactual experiments.
+The valid dropout run's whole-run filtered/raw RMSE was 0.0352/1.8119 m, with final
+filtered position error 0.0297 m. See `results/dropout/comparison.png` and
+`results/dropout/sensor_events.log` for the graph and cut/resume evidence.
+
+Native geometric tests are separate and are not counted as Gazebo results.
 
 ## Limitations, remaining evidence and ownership
 

@@ -4,7 +4,6 @@ import time
 import rclpy
 from rclpy.node import Node
 from rclpy.parameter import Parameter
-from rclpy.parameter_client import AsyncParameterClient
 from rcl_interfaces.srv import SetParameters
 
 
@@ -15,10 +14,12 @@ def main():
     node.declare_parameter('at',60.);node.declare_parameter('duration',5.)
     at=node.get_parameter('at').value;duration=node.get_parameter('duration').value
     if at<0 or duration<=0:raise ValueError('at >=0, duration >0 required')
-    client=AsyncParameterClient(node,'/dvl_sim')
+    client=node.create_client(SetParameters,'/dvl_sim/set_parameters')
     def set_enabled(enabled):
-        if not client.wait_for_services(timeout_sec=5.):raise RuntimeError('dvl_sim parameter service unavailable')
-        future=client.set_parameters([Parameter('enabled',value=enabled)])
+        if not client.wait_for_service(timeout_sec=5.):raise RuntimeError('dvl_sim parameter service unavailable')
+        request=SetParameters.Request()
+        request.parameters=[Parameter('enabled',value=enabled).to_parameter_msg()]
+        future=client.call_async(request)
         rclpy.spin_until_future_complete(node,future,timeout_sec=5.)
         if not future.done() or future.result() is None or not all(r.successful for r in future.result().results):
             raise RuntimeError('DVL parameter change failed')
@@ -28,7 +29,7 @@ def main():
             rclpy.spin_once(node,timeout_sec=.05)
             now=node.get_clock().now().nanoseconds/1e9
             if now>=at:break
-        set_enabled(False);disabled=True
+        disabled=True;set_enabled(False)
         start=node.get_clock().now().nanoseconds/1e9
         node.get_logger().info('DVL disabled at sim_time='+str(start))
         while rclpy.ok() and node.get_clock().now().nanoseconds/1e9-start<duration:rclpy.spin_once(node,timeout_sec=.02)

@@ -1,0 +1,59 @@
+Under Pressure AUV Team - 3. Hafta Yazılım Ödevi Raporu
+
+Emirali Uzun
+
+1. Sistem ve tasarım kararları
+
+Çalışma Ubuntu 22.04, ROS 2 Humble ve Gazebo Fortress üzerinde, C++17 kontrol/estimation ve Python 3 evaluation bileşenleriyle geliştirildi. up_week3, önceki paketleri genişletir; heartbeat_publisher, heartbeat_subscriber, camera_monitor ve red_target_detector kendi paketlerinden tek week3.launch.py ile başlatılır. /camera/image_raw ve /vision/* arayüzleri korunur. Node mesajları launch.log içinde, önceki haftaların mesajları ayrıca previous_weeks.log içinde saklanır.
+
+Araç sabit depth ile planar hareket eder. Collision box 0,54 × 0,47 × 0,25 m, mass 12,5 kg ve inertia değerleri 0,19 / 0,36 / 0,44 kg·m²’dir. Gazebo VelocityControl ile /cmd_vel üzerinden body-frame linear x/y [m/s] ve angular z [rad/s] uygulanır. Gravity kapalıdır. Thruster, buoyancy ve hydrodynamics yerine doğrudan velocity control seçimi, model tuning yükünü azaltıp algılama ve navigation davranışını sınamaya odaklanır; fiziksel AUV doğrulaması iddiası taşımaz.
+
+Veri akışı: IMU/DVL/mag → EKF → filtered odometry; filtered odometry + range + vision → explorer/controller → /cmd_vel. Ground truth ve SDF geometry yalnızca evaluator ile RViz’e gider. Hazır navigation veya localization stack kullanılmaz.
+
+2. Hangi sensor, hangi görev için kullanılıyor?
+
+Noise değerleri sentetik simulation seçimleridir. Ayrı left/right Range topic’leri uyumluluk için korunur; gereksiz ikinci bir sensor fusion girişi gibi sunulmaz. Planar hareket ve sensor yüksekliğini kapatan duvarlar nedeniyle 3D scan eklenmedi.
+
+3. EKF’nin temel işleyişi
+
+State [x, y, yaw, vx_body, vy_body, gyro_bias] olarak tutulur. İlk 5 s stationary calibration ile IMU/DVL bias ve magnetic reference hesaplanır. Prediction: p_dot=R(yaw)·v ve yaw_dot=gyro_z-bias; body acceleration velocity’yi ilerletir. DVL velocity’yi, magnetic heading yaw’ı düzeltir. Jacobian covariance propagation ve Joseph correction kullanılır. /odometry/filtered, covariance ve odom → base_link TF nominal 50 Hz’dir. Ayarlar estimator.yaml’dan gelir. Sensor 2 s’den uzun kesilince kalan ölçümlerle devam edilir; veri dönünce correction otomatik başlar. Absolute position correction yoktur.
+
+Calibration ve mapping: Explorer geçerli EKF odometry, range ring ve bottom clearance bekler. Beam’ler acquisition timestamp’ine yakın odometry pose ile 0,125 m occupancy grid’e işlenir; wall endpoint occupied, aradaki ray free olur. Aynı scan içinde occupied endpoint free güncellemesine üstün gelir.
+
+4. Algoritma ve test sonuçları
+
+Frontier ve path tracking: Bilinen free alanın unknown sınırlarından erişilebilir frontier seçilir. Footprint inflation, wall cost ve diagonal corner checks ile Dijkstra path hesaplanır. Önce heading hizalanır, sonra lookahead point izlenir. Dengeli lateral response/deadband sağ-sol salınımı azaltır. Her komut swept footprint ile safety_distance=0,10 m için denetlenir. İlerleme durursa frontier geçici reddedilir; uygun clearance varsa yavaş recovery uygulanır.
+
+Visual tracking ve completion: Kararlı kırmızı detection keşfin önüne geçer. Image offset, acquisition-time yaw ile odom-frame bearing’e çevrilir; güncel yaw’a göre dönüş hesaplanır. Panel bbox height yaklaşık range sağlar, front range ile uyuşması aranır. Kısa detection kaybında translation durur; uzarsa son bearing çevresinde arama, 8 s sonra exploration yapılır. |x| ≤ 0,08 ve camera-target distance 1,0 ± 0,20 m iken HOLD_TARGET başlar. Target timeout 1,5 s’dir. En az 5 s hold ve aralık sonunu doğrulayan yeni image sonrası COMPLETE / true yayınlanır; motion sıfırlanır.
+
+Test seti 20261203_175242: Her maze için 2 normal + 2 dim, toplam 8 gerçek Gazebo koşusu; start (-5,-5,yaw=0) ve (-4,9,-5,yaw=0,15). Her koşu restart ve izole domain/partition ile başlatıldı. Başarı %100, collision 0, mean time 160.65 sim s; mean run RMSE EKF/raw 0.0613/1.0465 m. Dropout ayrı tutuldu.
+
+Evaluator timestamp interpolation ile ground truth’a karşı RMSE/final error ölçer; trajectory fitting yapmaz. Contact ve SAT overlap girişleri 0,25 s episode aralığıyla birleştirilir. True mesajına ek olarak target geometry, FOV/occlusion ve 5 s kesintisiz hold bağımsız doğrulanır.
+
+Tablodaki final error EKF içindir; target |x| ground-truth projection’dan hesaplanır. Tüm koşularda fusion RMSE raw odometry’den düşüktür. Final position error / traveled path oranının en yüksek değeri %0,282’dir (istenen <%3). En kısa bağımsız doğrulanmış hold 6,372 s, en büyük final |x| 0,0751’dir. PDF eşikleri |x| ≤ 0,1 ve distance 1,0 ± 0,25 m’dir. Süreler simulation time’dır.
+
+Şekil 1. a_normal_1: ground truth, raw odometry ve EKF path; sağda position error. Grafik evaluator kayıtlarından üretilmiştir.
+
+Ayrıntılı CSV: hafta3_test_metrikleri.csv; 8 baseline + 1 ayrı dropout koşusu, her iki odometry için RMSE/final position/yaw error, target hataları, verified hold, başlangıç ve source JSON referanslarını içerir. İngilizce column adlarında birimler belirtilmiştir.
+
+DVL dropout, sorunlar ve sınırlar
+
+5. Beş saniyelik DVL kesinti testi
+
+A-normal koşusunda DVL publishing simulation time 60,000 s’de kapatıldı, 65,000 s’de açıldı. Parameter events kesintinin tam 5,000 s olduğunu doğruladı. state_estimator, 2,0 s veri yokluğunda velocity updates’i askıya aldı ve veri dönünce otomatik devam etti. Koşu 171,232 s’de başarıyla tamamlandı; collision sayısı sıfırdı. Bu koşu 8 baseline’dan ayrı raporlandı.
+
+Şekil 2. Ayrı DVL dropout koşusu; error grafiği 55-70 s penceresine odaklanır; kırmızı aralık 60-65 s kesintisidir. Kesinti pencereleri hafta3_dvl_kesinti_metrikleri.csv dosyasındadır.
+
+Kesinti sonrası 65-70 s penceresinde EKF error’u önceki düzeyine hemen dönmedi. Absolute position correction bulunmadığı için biriken displacement error velocity correction ile doğrudan silinmez. Raw odometry, iki saniyelik timeout sonrası zero velocity kabul ederek traveled distance kaybeder. Bu üç pencere tek bir noisy trial’dan gelir; eşlenmiş counterfactual deney veya genellenebilir dayanıklılık kanıtı değildir.
+
+6. Karşılaşılan sorunlar ve sınırlar
+
+Birden fazla ROS session aynı topic’lerde çakıştığında tutarsız davranış oluştu; koşular domain/partition ile ayrıldı. Lateral correction için deadband, path tracking için persistent goal kullanıldı. RViz/debug yükü ve seyrek detection delivery, kısa target timeout ile birlikte HOLD_TARGET sayacını sıfırlayarak sağ-sol aramaya neden oldu. Image/detection QoS ayarları düzenlendi, image acquisition time odometry ile eşleştirildi ve target_timeout 1,5 s yapıldı. Sonuç için hold sonunu doğrulayan yeni image gerekir; controller toleransları |x| ≤ 0,08 ve distance 1,0 ± 0,20 m’dir.
+
+Frontier seçimi global coverage veya optimal route garantisi vermez. Drift map’i bozabilir; sentetik DVL slip’i gözleyemez. Collision sayımı kısa ayrılmaları birleştirebilir; evaluator axis-aligned box worlds ile sınırlıdır. Son kodla 8 koşu ve dropout doğrulandı. Screenshot seti ve 6-10 dakikalık sesli demo ayrı teslim kanıtlarıdır; near-red distractor rejection ve canlı parameter değişiminin etkisi demoda gösterilmelidir.
+
+7. Kaynaklar ve çalışma sahipliği
+
+Proje kaynakları: up_week1/up_week2/up_week3; config, SDF, evaluator ve test JSON kayıtları. Gereksinimler: Under_Pressure_Hafta_3.pdf. Yaklaşım referansları: B. Yamauchi, “A Frontier-Based Approach for Autonomous Exploration”, CIRA 1997; ROS 2 Humble ve Gazebo Fortress dokümantasyonu. OpenAI Codex; implementation, debugging, test automation, metric analizi ve rapor hazırlığında kullanıldı. Teslim sahibi, kodu ve tasarım kararlarını açıklamakla sorumludur.
+
+Yeniden üretim: week3.launch.py; maze:=a|b, lighting:=normal|dim, x/y/yaw; evaluate:=true. DVL testi: dropout:=true. Baseline ve dropout CSV’leri ayrı analiz edilmelidir.

@@ -3,7 +3,7 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'eval'))
-from metrics import world_pose,local_pose,interpolate,touches_box,target_errors,estimation_metrics,read_world,count_contact_episodes
+from metrics import world_pose,local_pose,interpolate,touches_box,target_errors,estimation_metrics,read_world,count_contact_episodes,target_visible,continuous_hold
 
 class MetricsTests(unittest.TestCase):
     def test_frame_rotation_and_inverse(self):
@@ -33,6 +33,21 @@ class MetricsTests(unittest.TestCase):
         self.assertAlmostEqual(result['final_position_error_m'],.2)
     def test_contact_sources_merge_without_losing_disjoint_events(self):
         self.assertEqual(count_contact_episodes([1.,1.02,3.,4.]),3)
+
+    def test_target_occlusion_rejected(self):
+        target=(1.315,0,-1,.05,.24,.24)
+        self.assertTrue(target_visible((0,0,0),target,[target]))
+        self.assertFalse(target_visible((0,0,0),target,[target,(.7,0,-1,.05,1,1)]))
+        self.assertFalse(target_visible((0,0,math.pi),target,[target]))
+
+    def test_physical_hold_ignores_detector_delivery_gaps(self):
+        samples=[(i*.04,True) for i in range(151)]
+        self.assertAlmostEqual(continuous_hold(samples,6),6)
+        interrupted=[(i*.04,i!=100) for i in range(151)]
+        self.assertLess(continuous_hold(interrupted,6),2.1)
+        self.assertEqual(continuous_hold(samples,7),0)
+        missing_truth=[(0,True),(5,True),(5.04,True)]
+        self.assertAlmostEqual(continuous_hold(missing_truth,5.04),.04)
 
     def test_worlds_have_one_target(self):
         for maze in ('a','b'):

@@ -18,7 +18,7 @@ Controller values are runtime-readable; sensor and estimator settings load at st
 | `distance_tolerance` | `0.2` | Completion distance tolerance [m] | .05 .. .25 |
 | `center_tolerance` | `0.08` | Normalized image horizontal completion tolerance | .02 .. .1 |
 | `hold_duration` | `5.0` | Continuous completion hold [s] | 5. .. 20. |
-| `target_timeout` | `0.6` | Fresh valid detection maximum age [s] | .2 .. 2. |
+| `target_timeout` | `1.5` | Fresh valid detection maximum age [s] | .2 .. 2. |
 | `bottom_clearance` | `0.3` | Minimum floor clearance from bottom sensor [m] | .1 .. .7 |
 | `reacquire_timeout` | `8.0` | Maximum target absence before exploration resumes [s] | 1. .. 20. |
 | `lateral_gain` | `0.6` | Lateral wall-response gain [1/s] | 0. .. 2. |

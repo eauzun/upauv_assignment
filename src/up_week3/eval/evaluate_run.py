@@ -13,7 +13,7 @@ from geometry_msgs.msg import PointStamped, PoseStamped
 from std_msgs.msg import Bool
 from ros_gz_interfaces.msg import Contacts
 from rcl_interfaces.msg import ParameterEvent
-from metrics import (wrap, local_pose, read_world, touches_box, target_errors, estimation_metrics, count_contact_episodes)
+from metrics import (wrap, local_pose, read_world, touches_box, target_errors, estimation_metrics, count_contact_episodes, target_visible, continuous_hold)
 
 
 def stamp(m):
@@ -35,7 +35,7 @@ class Evaluator(Node):
         self.boxes,self.target=read_world(self.get_parameter('world_file').value)
         self.out=Path(self.get_parameter('out_dir').value)/self.get_parameter('run_id').value
         self.out.mkdir(parents=True,exist_ok=True)
-        self.truth=[];self.raw=[];self.filtered=[];self.vision=[];self.distance=[]
+        self.truth=[];self.raw=[];self.filtered=[];self.vision=[];self.distance=[];self.physical_hold=[]
         self.complete_time=None;self.completion_hold=0.;self.hold_since=None;self.max_hold=0.;self.done=False
         self.collision_events=[];self.contact_episodes=0;self.contact_last=-1e9;self.geometry_episodes=0;self.in_contact=False
         self.offset=None;self.offset_time=-1e9;self.last_truth_wall=time.monotonic()
@@ -96,7 +96,8 @@ class Evaluator(Node):
         self.in_contact=contact
         distance,center=target_errors(p,self.target)
         visible=0<=t-self.offset_time<=.3 and self.offset is not None and abs(self.offset)<=.1
-        valid=visible and center is not None and abs(center)<=.1 and .75<=distance<=1.25
+        valid=center is not None and abs(center)<=.1 and .75<=distance<=1.25 and target_visible(p,self.target,self.boxes,m.pose.pose.position.z)
+        self.physical_hold.append((t,valid))
         if valid:
             if self.hold_since is None:self.hold_since=t
             self.max_hold=max(self.max_hold,t-self.hold_since)
@@ -122,6 +123,8 @@ class Evaluator(Node):
                 self.publisher_conflict=True;self.failure='multiple publishers: '+topic
         if self.complete_time is not None and t>=self.complete_time+.3:self.finish('complete')
         elif t>=self.get_parameter('timeout').value:self.finish('timeout')
+        elif not self.received_truth and time.monotonic()-self.last_truth_wall>60:
+            self.failure='no ground truth within 60 wall seconds: simulator/model startup failed';self.finish(self.failure)
         elif self.received_truth and time.monotonic()-self.last_truth_wall>30:self.finish('simulation clock/sensors stalled')
         elif self.failure:self.finish(self.failure)
 
@@ -135,9 +138,11 @@ class Evaluator(Node):
         raw,re=estimation_metrics(truth,self.raw,self.origin,end)
         final=min(self.distance,key=lambda d:abs(d[0]-end)) if self.distance else None
         reported=self.complete_time is not None
+        self.completion_hold=continuous_hold(self.physical_hold,end)
         success=reported and self.completion_hold>=5 and end<=600 and not self.failure
         report={'run_id':self.get_parameter('run_id').value,'maze':self.get_parameter('maze').value,
                 'lighting':self.get_parameter('lighting').value,'origin':self.origin,'reason':reason,
+                'evaluation_version':2,'hold_method':'continuous truth geometry with FOV/occlusion check; detector freshness reported separately',
                 'reported_complete':reported,'success':success,'complete_time_sim_s':self.complete_time,
                 'completion_verified_hold_s':self.completion_hold,'max_valid_hold_s':self.max_hold,'path_length_m':path,
                 'collision_count':count_contact_episodes([t for t in self.collision_events if t<=end]),

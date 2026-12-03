@@ -116,3 +116,42 @@ def count_contact_episodes(events, gap=.25):
         if not merged or t-merged[-1]>gap:
             merged.append(t)
     return len(merged)
+
+
+def target_visible(pose, target, boxes, z=-1.):
+    """Geometric camera visibility, independent of detector delivery timing."""
+    x,y,yaw=pose
+    cx,cy=x+.265*math.cos(yaw),y+.265*math.sin(yaw)
+    _,offset=target_errors(pose,target)
+    if offset is None or abs(offset)>1:
+        return False
+    dx,dy=target[0]-cx,target[1]-cy
+    for box in boxes:
+        if box==target or not box[2]-box[5]<z<box[2]+box[5]:
+            continue
+        lo,hi=0.,1.
+        for origin,direction,lower,upper in ((cx,dx,box[0]-box[3],box[0]+box[3]),
+                                            (cy,dy,box[1]-box[4],box[1]+box[4])):
+            if abs(direction)<1e-12:
+                if origin<lower or origin>upper:hi=-1.
+            else:
+                a,b=(lower-origin)/direction,(upper-origin)/direction
+                if a>b:a,b=b,a
+                lo,hi=max(lo,a),min(hi,b)
+        if hi>=lo and hi>=0 and lo<1:
+            return False
+    return True
+
+
+def continuous_hold(samples, end_time, max_gap=.15):
+    """Duration of current verified hold; invalid poses or missing truth reset it."""
+    start=None;last=None
+    for t,valid in samples:
+        if t>end_time:break
+        if not valid or (last is not None and (t-last>max_gap or t<last)):
+            start=None
+        if valid and start is None:start=t
+        last=t
+    if start is None or last is None or end_time-last>max_gap:
+        return 0.
+    return last-start

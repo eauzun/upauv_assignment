@@ -30,9 +30,9 @@ RedTargetDetector::RedTargetDetector(void)
 	this->_offPub = this->create_publisher<geometry_msgs::msg::PointStamped>(
 		"/vision/target_offset", 10);
 	this->_dbgPub = this->create_publisher<sensor_msgs::msg::Image>(
-		"/vision/debug_image", rclcpp::QoS(1));
+		"/vision/debug_image", rclcpp::SensorDataQoS().keep_last(1));
 	this->_sub = this->create_subscription<sensor_msgs::msg::Image>(
-		"/camera/image_raw", rclcpp::SensorDataQoS().keep_last(1),
+		"/camera/image_raw", rclcpp::QoS(5).reliable(),
 		std::bind(&RedTargetDetector::_onImage, this, std::placeholders::_1));
 	this->_logTimer = this->create_wall_timer(std::chrono::seconds(1),
 		std::bind(&RedTargetDetector::_onLog, this));

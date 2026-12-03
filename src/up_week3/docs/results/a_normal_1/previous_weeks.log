@@ -1,0 +1,852 @@
+[INFO] [camera_monitor-4]: process started with pid [169]
+[INFO] [heartbeat_publisher-5]: process started with pid [171]
+[INFO] [heartbeat_subscriber-6]: process started with pid [173]
+[INFO] [red_target_detector-9]: process started with pid [179]
+[heartbeat_publisher-5] [INFO] [1796309575.019195961] [heartbeat_publisher]: heartbeat_publisher started
+[heartbeat_subscriber-6] [INFO] [1796309575.087444362] [heartbeat_subscriber]: heartbeat_subscriber started
+[camera_monitor-4] [INFO] [1796309575.102606628] [camera_monitor]: camera_monitor started
+[red_target_detector-9] [INFO] [1796309575.223227217] [red_target_detector]: red_target_detector started
+[heartbeat_publisher-5] [INFO] [1796309576.019363861] [heartbeat_publisher]: published: Emirali heartbeat #0
+[heartbeat_subscriber-6] [INFO] [1796309576.019527260] [heartbeat_subscriber]: received: Emirali heartbeat #0
+[camera_monitor-4] [INFO] [1796309576.102699266] [camera_monitor]: width=0 height=0 encoding= total=0 rate=0 Hz
+[red_target_detector-9] [INFO] [1796309576.223322570] [red_target_detector]: frames=0 detected=no center=(0.0, 0.0) area=0 avg=0.00 ms
+[heartbeat_publisher-5] [INFO] [1796309577.019393040] [heartbeat_publisher]: published: Emirali heartbeat #1
+[heartbeat_subscriber-6] [INFO] [1796309577.019533605] [heartbeat_subscriber]: received: Emirali heartbeat #1
+[camera_monitor-4] [INFO] [1796309577.102698198] [camera_monitor]: width=0 height=0 encoding= total=0 rate=0 Hz
+[red_target_detector-9] [INFO] [1796309577.223339746] [red_target_detector]: frames=0 detected=no center=(0.0, 0.0) area=0 avg=0.00 ms
+[heartbeat_publisher-5] [INFO] [1796309578.020503650] [heartbeat_publisher]: published: Emirali heartbeat #2
+[heartbeat_subscriber-6] [INFO] [1796309578.021276579] [heartbeat_subscriber]: received: Emirali heartbeat #2
+[camera_monitor-4] [INFO] [1796309578.102710444] [camera_monitor]: width=0 height=0 encoding= total=0 rate=0 Hz
+[red_target_detector-9] [INFO] [1796309578.223405002] [red_target_detector]: frames=0 detected=no center=(0.0, 0.0) area=0 avg=0.00 ms
+[heartbeat_subscriber-6] [INFO] [1796309579.019456756] [heartbeat_subscriber]: received: Emirali heartbeat #3
+[heartbeat_publisher-5] [INFO] [1796309579.019563498] [heartbeat_publisher]: published: Emirali heartbeat #3
+[camera_monitor-4] [INFO] [1796309579.102719975] [camera_monitor]: width=0 height=0 encoding= total=0 rate=0 Hz
+[red_target_detector-9] [INFO] [1796309579.223988928] [red_target_detector]: frames=0 detected=no center=(0.0, 0.0) area=0 avg=0.00 ms
+[heartbeat_publisher-5] [INFO] [1796309580.020035232] [heartbeat_publisher]: published: Emirali heartbeat #4
+[heartbeat_subscriber-6] [INFO] [1796309580.020191266] [heartbeat_subscriber]: received: Emirali heartbeat #4
+[camera_monitor-4] [INFO] [1796309580.103317687] [camera_monitor]: width=0 height=0 encoding= total=0 rate=0 Hz
+[red_target_detector-9] [INFO] [1796309580.223367037] [red_target_detector]: frames=0 detected=no center=(0.0, 0.0) area=0 avg=0.00 ms
+[heartbeat_publisher-5] [INFO] [1796309581.021312487] [heartbeat_publisher]: published: Emirali heartbeat #5
+[heartbeat_subscriber-6] [INFO] [1796309581.021490222] [heartbeat_subscriber]: received: Emirali heartbeat #5
+[camera_monitor-4] [INFO] [1796309581.102800474] [camera_monitor]: width=0 height=0 encoding= total=0 rate=0 Hz
+[red_target_detector-9] [INFO] [1796309581.223396055] [red_target_detector]: frames=0 detected=no center=(0.0, 0.0) area=0 avg=0.00 ms
+[heartbeat_subscriber-6] [INFO] [1796309582.019472747] [heartbeat_subscriber]: received: Emirali heartbeat #6
+[heartbeat_publisher-5] [INFO] [1796309582.019530245] [heartbeat_publisher]: published: Emirali heartbeat #6
+[camera_monitor-4] [INFO] [1796309582.102767605] [camera_monitor]: width=640 height=480 encoding=rgb8 total=4 rate=4 Hz
+[red_target_detector-9] [INFO] [1796309582.223412379] [red_target_detector]: frames=6 detected=no center=(0.0, 0.0) area=0 avg=4.58 ms
+[heartbeat_publisher-5] [INFO] [1796309583.020562888] [heartbeat_publisher]: published: Emirali heartbeat #7
+[heartbeat_subscriber-6] [INFO] [1796309583.020690779] [heartbeat_subscriber]: received: Emirali heartbeat #7
+[camera_monitor-4] [INFO] [1796309583.102781915] [camera_monitor]: width=640 height=480 encoding=rgb8 total=21 rate=17 Hz
+[red_target_detector-9] [INFO] [1796309583.223414957] [red_target_detector]: frames=17 detected=no center=(0.0, 0.0) area=0 avg=3.65 ms
+[heartbeat_publisher-5] [INFO] [1796309584.019646210] [heartbeat_publisher]: published: Emirali heartbeat #8
+[heartbeat_subscriber-6] [INFO] [1796309584.019912764] [heartbeat_subscriber]: received: Emirali heartbeat #8
+[camera_monitor-4] [INFO] [1796309584.102832304] [camera_monitor]: width=640 height=480 encoding=rgb8 total=38 rate=17 Hz
+[red_target_detector-9] [INFO] [1796309584.223512525] [red_target_detector]: frames=17 detected=no center=(0.0, 0.0) area=0 avg=3.07 ms
+[heartbeat_publisher-5] [INFO] [1796309585.020815872] [heartbeat_publisher]: published: Emirali heartbeat #9
+[heartbeat_subscriber-6] [INFO] [1796309585.020953382] [heartbeat_subscriber]: received: Emirali heartbeat #9
+[camera_monitor-4] [INFO] [1796309585.102990566] [camera_monitor]: width=640 height=480 encoding=rgb8 total=45 rate=7 Hz
+[red_target_detector-9] [INFO] [1796309585.223969340] [red_target_detector]: frames=6 detected=no center=(0.0, 0.0) area=0 avg=5.33 ms
+[heartbeat_publisher-5] [INFO] [1796309586.019450477] [heartbeat_publisher]: published: Emirali heartbeat #10
+[heartbeat_subscriber-6] [INFO] [1796309586.019590001] [heartbeat_subscriber]: received: Emirali heartbeat #10
+[camera_monitor-4] [INFO] [1796309586.102822301] [camera_monitor]: width=640 height=480 encoding=rgb8 total=54 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309586.223428282] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.82 ms
+[heartbeat_publisher-5] [INFO] [1796309587.019474466] [heartbeat_publisher]: published: Emirali heartbeat #11
+[heartbeat_subscriber-6] [INFO] [1796309587.020173716] [heartbeat_subscriber]: received: Emirali heartbeat #11
+[camera_monitor-4] [INFO] [1796309587.105423946] [camera_monitor]: width=640 height=480 encoding=rgb8 total=62 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309587.223424248] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.34 ms
+[heartbeat_publisher-5] [INFO] [1796309588.020416548] [heartbeat_publisher]: published: Emirali heartbeat #12
+[heartbeat_subscriber-6] [INFO] [1796309588.020886215] [heartbeat_subscriber]: received: Emirali heartbeat #12
+[camera_monitor-4] [INFO] [1796309588.102821116] [camera_monitor]: width=640 height=480 encoding=rgb8 total=70 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309588.223843954] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.56 ms
+[heartbeat_subscriber-6] [INFO] [1796309589.019699898] [heartbeat_subscriber]: received: Emirali heartbeat #13
+[heartbeat_publisher-5] [INFO] [1796309589.019597565] [heartbeat_publisher]: published: Emirali heartbeat #13
+[camera_monitor-4] [INFO] [1796309589.102822241] [camera_monitor]: width=640 height=480 encoding=rgb8 total=79 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309589.223475601] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.88 ms
+[heartbeat_subscriber-6] [INFO] [1796309590.019762760] [heartbeat_subscriber]: received: Emirali heartbeat #14
+[heartbeat_publisher-5] [INFO] [1796309590.019842340] [heartbeat_publisher]: published: Emirali heartbeat #14
+[camera_monitor-4] [INFO] [1796309590.102865235] [camera_monitor]: width=640 height=480 encoding=rgb8 total=88 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309590.231472362] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.88 ms
+[heartbeat_publisher-5] [INFO] [1796309591.020909278] [heartbeat_publisher]: published: Emirali heartbeat #15
+[heartbeat_subscriber-6] [INFO] [1796309591.021026780] [heartbeat_subscriber]: received: Emirali heartbeat #15
+[camera_monitor-4] [INFO] [1796309591.103055317] [camera_monitor]: width=640 height=480 encoding=rgb8 total=96 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309591.223510774] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.31 ms
+[heartbeat_subscriber-6] [INFO] [1796309592.019601753] [heartbeat_subscriber]: received: Emirali heartbeat #16
+[heartbeat_publisher-5] [INFO] [1796309592.020122626] [heartbeat_publisher]: published: Emirali heartbeat #16
+[camera_monitor-4] [INFO] [1796309592.102894367] [camera_monitor]: width=640 height=480 encoding=rgb8 total=105 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309592.223521468] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.31 ms
+[heartbeat_subscriber-6] [INFO] [1796309593.019652562] [heartbeat_subscriber]: received: Emirali heartbeat #17
+[heartbeat_publisher-5] [INFO] [1796309593.019709640] [heartbeat_publisher]: published: Emirali heartbeat #17
+[camera_monitor-4] [INFO] [1796309593.103489904] [camera_monitor]: width=640 height=480 encoding=rgb8 total=114 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309593.223539104] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.30 ms
+[heartbeat_publisher-5] [INFO] [1796309594.019594385] [heartbeat_publisher]: published: Emirali heartbeat #18
+[heartbeat_subscriber-6] [INFO] [1796309594.020453137] [heartbeat_subscriber]: received: Emirali heartbeat #18
+[camera_monitor-4] [INFO] [1796309594.102916555] [camera_monitor]: width=640 height=480 encoding=rgb8 total=122 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309594.223557823] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.03 ms
+[heartbeat_publisher-5] [INFO] [1796309595.019582446] [heartbeat_publisher]: published: Emirali heartbeat #19
+[heartbeat_subscriber-6] [INFO] [1796309595.019668578] [heartbeat_subscriber]: received: Emirali heartbeat #19
+[camera_monitor-4] [INFO] [1796309595.105417560] [camera_monitor]: width=640 height=480 encoding=rgb8 total=131 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309595.223545382] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.32 ms
+[heartbeat_publisher-5] [INFO] [1796309596.020687075] [heartbeat_publisher]: published: Emirali heartbeat #20
+[heartbeat_subscriber-6] [INFO] [1796309596.020795509] [heartbeat_subscriber]: received: Emirali heartbeat #20
+[camera_monitor-4] [INFO] [1796309596.102939345] [camera_monitor]: width=640 height=480 encoding=rgb8 total=140 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309596.223553281] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.33 ms
+[heartbeat_subscriber-6] [INFO] [1796309597.019830571] [heartbeat_subscriber]: received: Emirali heartbeat #21
+[heartbeat_publisher-5] [INFO] [1796309597.020537846] [heartbeat_publisher]: published: Emirali heartbeat #21
+[camera_monitor-4] [INFO] [1796309597.103465381] [camera_monitor]: width=640 height=480 encoding=rgb8 total=148 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309597.229510120] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.60 ms
+[heartbeat_publisher-5] [INFO] [1796309598.020966018] [heartbeat_publisher]: published: Emirali heartbeat #22
+[heartbeat_subscriber-6] [INFO] [1796309598.022007344] [heartbeat_subscriber]: received: Emirali heartbeat #22
+[camera_monitor-4] [INFO] [1796309598.105100041] [camera_monitor]: width=640 height=480 encoding=rgb8 total=157 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309598.224545180] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.39 ms
+[heartbeat_subscriber-6] [INFO] [1796309599.019687227] [heartbeat_subscriber]: received: Emirali heartbeat #23
+[heartbeat_publisher-5] [INFO] [1796309599.019754774] [heartbeat_publisher]: published: Emirali heartbeat #23
+[camera_monitor-4] [INFO] [1796309599.102985792] [camera_monitor]: width=640 height=480 encoding=rgb8 total=165 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309599.223683276] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.69 ms
+[heartbeat_publisher-5] [INFO] [1796309600.019708019] [heartbeat_publisher]: published: Emirali heartbeat #24
+[heartbeat_subscriber-6] [INFO] [1796309600.020491228] [heartbeat_subscriber]: received: Emirali heartbeat #24
+[camera_monitor-4] [INFO] [1796309600.104468004] [camera_monitor]: width=640 height=480 encoding=rgb8 total=174 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309600.230177129] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.70 ms
+[heartbeat_subscriber-6] [INFO] [1796309601.019764038] [heartbeat_subscriber]: received: Emirali heartbeat #25
+[heartbeat_publisher-5] [INFO] [1796309601.020469220] [heartbeat_publisher]: published: Emirali heartbeat #25
+[camera_monitor-4] [INFO] [1796309601.103001528] [camera_monitor]: width=640 height=480 encoding=rgb8 total=183 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309601.223640111] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.36 ms
+[heartbeat_subscriber-6] [INFO] [1796309602.019723766] [heartbeat_subscriber]: received: Emirali heartbeat #26
+[heartbeat_publisher-5] [INFO] [1796309602.020287600] [heartbeat_publisher]: published: Emirali heartbeat #26
+[camera_monitor-4] [INFO] [1796309602.103021299] [camera_monitor]: width=640 height=480 encoding=rgb8 total=191 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309602.223645284] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.98 ms
+[heartbeat_subscriber-6] [INFO] [1796309603.019762081] [heartbeat_subscriber]: received: Emirali heartbeat #27
+[heartbeat_publisher-5] [INFO] [1796309603.019846461] [heartbeat_publisher]: published: Emirali heartbeat #27
+[camera_monitor-4] [INFO] [1796309603.103206071] [camera_monitor]: width=640 height=480 encoding=rgb8 total=200 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309603.224515911] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.27 ms
+[heartbeat_subscriber-6] [INFO] [1796309604.020015383] [heartbeat_subscriber]: received: Emirali heartbeat #28
+[heartbeat_publisher-5] [INFO] [1796309604.020094963] [heartbeat_publisher]: published: Emirali heartbeat #28
+[camera_monitor-4] [INFO] [1796309604.103029682] [camera_monitor]: width=640 height=480 encoding=rgb8 total=209 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309604.223870576] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.62 ms
+[heartbeat_subscriber-6] [INFO] [1796309605.019744745] [heartbeat_subscriber]: received: Emirali heartbeat #29
+[heartbeat_publisher-5] [INFO] [1796309605.019840015] [heartbeat_publisher]: published: Emirali heartbeat #29
+[camera_monitor-4] [INFO] [1796309605.103223090] [camera_monitor]: width=640 height=480 encoding=rgb8 total=218 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309605.224432740] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.42 ms
+[heartbeat_publisher-5] [INFO] [1796309606.020464327] [heartbeat_publisher]: published: Emirali heartbeat #30
+[heartbeat_subscriber-6] [INFO] [1796309606.020626072] [heartbeat_subscriber]: received: Emirali heartbeat #30
+[camera_monitor-4] [INFO] [1796309606.103130849] [camera_monitor]: width=640 height=480 encoding=rgb8 total=226 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309606.223730027] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.73 ms
+[heartbeat_publisher-5] [INFO] [1796309607.019699727] [heartbeat_publisher]: published: Emirali heartbeat #31
+[heartbeat_subscriber-6] [INFO] [1796309607.019838729] [heartbeat_subscriber]: received: Emirali heartbeat #31
+[camera_monitor-4] [INFO] [1796309607.103246190] [camera_monitor]: width=640 height=480 encoding=rgb8 total=234 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309607.224531503] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.48 ms
+[heartbeat_publisher-5] [INFO] [1796309608.020796260] [heartbeat_publisher]: published: Emirali heartbeat #32
+[heartbeat_subscriber-6] [INFO] [1796309608.022095182] [heartbeat_subscriber]: received: Emirali heartbeat #32
+[camera_monitor-4] [INFO] [1796309608.103093204] [camera_monitor]: width=640 height=480 encoding=rgb8 total=243 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309608.224071718] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.14 ms
+[heartbeat_publisher-5] [INFO] [1796309609.019721734] [heartbeat_publisher]: published: Emirali heartbeat #33
+[heartbeat_subscriber-6] [INFO] [1796309609.019897256] [heartbeat_subscriber]: received: Emirali heartbeat #33
+[camera_monitor-4] [INFO] [1796309609.103074633] [camera_monitor]: width=640 height=480 encoding=rgb8 total=251 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309609.223735196] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.57 ms
+[heartbeat_publisher-5] [INFO] [1796309610.019790117] [heartbeat_publisher]: published: Emirali heartbeat #34
+[heartbeat_subscriber-6] [INFO] [1796309610.021831080] [heartbeat_subscriber]: received: Emirali heartbeat #34
+[camera_monitor-4] [INFO] [1796309610.103231802] [camera_monitor]: width=640 height=480 encoding=rgb8 total=260 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309610.224971704] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.58 ms
+[heartbeat_subscriber-6] [INFO] [1796309611.019989587] [heartbeat_subscriber]: received: Emirali heartbeat #35
+[heartbeat_publisher-5] [INFO] [1796309611.021408025] [heartbeat_publisher]: published: Emirali heartbeat #35
+[camera_monitor-4] [INFO] [1796309611.103218511] [camera_monitor]: width=640 height=480 encoding=rgb8 total=268 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309611.223759699] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=2.92 ms
+[heartbeat_subscriber-6] [INFO] [1796309612.019842943] [heartbeat_subscriber]: received: Emirali heartbeat #36
+[heartbeat_publisher-5] [INFO] [1796309612.020387040] [heartbeat_publisher]: published: Emirali heartbeat #36
+[camera_monitor-4] [INFO] [1796309612.103141268] [camera_monitor]: width=640 height=480 encoding=rgb8 total=277 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309612.224448814] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.63 ms
+[heartbeat_publisher-5] [INFO] [1796309613.020198538] [heartbeat_publisher]: published: Emirali heartbeat #37
+[heartbeat_subscriber-6] [INFO] [1796309613.020356636] [heartbeat_subscriber]: received: Emirali heartbeat #37
+[camera_monitor-4] [INFO] [1796309613.103181487] [camera_monitor]: width=640 height=480 encoding=rgb8 total=285 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309613.223781357] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.98 ms
+[heartbeat_publisher-5] [INFO] [1796309614.022457536] [heartbeat_publisher]: published: Emirali heartbeat #38
+[heartbeat_subscriber-6] [INFO] [1796309614.022811194] [heartbeat_subscriber]: received: Emirali heartbeat #38
+[camera_monitor-4] [INFO] [1796309614.103117049] [camera_monitor]: width=640 height=480 encoding=rgb8 total=294 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309614.223803011] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.00 ms
+[heartbeat_publisher-5] [INFO] [1796309615.019812195] [heartbeat_publisher]: published: Emirali heartbeat #39
+[heartbeat_subscriber-6] [INFO] [1796309615.019945637] [heartbeat_subscriber]: received: Emirali heartbeat #39
+[camera_monitor-4] [INFO] [1796309615.103199688] [camera_monitor]: width=640 height=480 encoding=rgb8 total=302 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309615.224283311] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.41 ms
+[heartbeat_publisher-5] [INFO] [1796309616.019831785] [heartbeat_publisher]: published: Emirali heartbeat #40
+[heartbeat_subscriber-6] [INFO] [1796309616.019941632] [heartbeat_subscriber]: received: Emirali heartbeat #40
+[camera_monitor-4] [INFO] [1796309616.103208588] [camera_monitor]: width=640 height=480 encoding=rgb8 total=311 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309616.226736526] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=5.14 ms
+[heartbeat_subscriber-6] [INFO] [1796309617.019905317] [heartbeat_subscriber]: received: Emirali heartbeat #41
+[heartbeat_publisher-5] [INFO] [1796309617.021538992] [heartbeat_publisher]: published: Emirali heartbeat #41
+[camera_monitor-4] [INFO] [1796309617.106149825] [camera_monitor]: width=640 height=480 encoding=rgb8 total=319 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309617.225416347] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.04 ms
+[heartbeat_publisher-5] [INFO] [1796309618.019850186] [heartbeat_publisher]: published: Emirali heartbeat #42
+[heartbeat_subscriber-6] [INFO] [1796309618.020913284] [heartbeat_subscriber]: received: Emirali heartbeat #42
+[camera_monitor-4] [INFO] [1796309618.103209426] [camera_monitor]: width=640 height=480 encoding=rgb8 total=327 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309618.224266048] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=2.78 ms
+[heartbeat_publisher-5] [INFO] [1796309619.019877691] [heartbeat_publisher]: published: Emirali heartbeat #43
+[heartbeat_subscriber-6] [INFO] [1796309619.021782748] [heartbeat_subscriber]: received: Emirali heartbeat #43
+[camera_monitor-4] [INFO] [1796309619.103194582] [camera_monitor]: width=640 height=480 encoding=rgb8 total=336 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309619.224069620] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=2.91 ms
+[heartbeat_publisher-5] [INFO] [1796309620.020080868] [heartbeat_publisher]: published: Emirali heartbeat #44
+[heartbeat_subscriber-6] [INFO] [1796309620.020191918] [heartbeat_subscriber]: received: Emirali heartbeat #44
+[camera_monitor-4] [INFO] [1796309620.103256892] [camera_monitor]: width=640 height=480 encoding=rgb8 total=344 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309620.223860619] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.05 ms
+[heartbeat_publisher-5] [INFO] [1796309621.019870665] [heartbeat_publisher]: published: Emirali heartbeat #45
+[heartbeat_subscriber-6] [INFO] [1796309621.019974120] [heartbeat_subscriber]: received: Emirali heartbeat #45
+[camera_monitor-4] [INFO] [1796309621.103262436] [camera_monitor]: width=640 height=480 encoding=rgb8 total=353 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309621.224158675] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.83 ms
+[heartbeat_publisher-5] [INFO] [1796309622.019887540] [heartbeat_publisher]: published: Emirali heartbeat #46
+[heartbeat_subscriber-6] [INFO] [1796309622.020005292] [heartbeat_subscriber]: received: Emirali heartbeat #46
+[camera_monitor-4] [INFO] [1796309622.104469098] [camera_monitor]: width=640 height=480 encoding=rgb8 total=361 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309622.224272062] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.09 ms
+[heartbeat_publisher-5] [INFO] [1796309623.019898825] [heartbeat_publisher]: published: Emirali heartbeat #47
+[heartbeat_subscriber-6] [INFO] [1796309623.021611899] [heartbeat_subscriber]: received: Emirali heartbeat #47
+[camera_monitor-4] [INFO] [1796309623.103223539] [camera_monitor]: width=640 height=480 encoding=rgb8 total=370 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309623.223876088] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.44 ms
+[heartbeat_publisher-5] [INFO] [1796309624.020326575] [heartbeat_publisher]: published: Emirali heartbeat #48
+[heartbeat_subscriber-6] [INFO] [1796309624.021465886] [heartbeat_subscriber]: received: Emirali heartbeat #48
+[camera_monitor-4] [INFO] [1796309624.103290369] [camera_monitor]: width=640 height=480 encoding=rgb8 total=378 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309624.223924773] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.17 ms
+[heartbeat_publisher-5] [INFO] [1796309625.019921774] [heartbeat_publisher]: published: Emirali heartbeat #49
+[heartbeat_subscriber-6] [INFO] [1796309625.020050618] [heartbeat_subscriber]: received: Emirali heartbeat #49
+[camera_monitor-4] [INFO] [1796309625.103454842] [camera_monitor]: width=640 height=480 encoding=rgb8 total=387 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309625.224079278] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.50 ms
+[heartbeat_publisher-5] [INFO] [1796309626.019882293] [heartbeat_publisher]: published: Emirali heartbeat #50
+[heartbeat_subscriber-6] [INFO] [1796309626.020011236] [heartbeat_subscriber]: received: Emirali heartbeat #50
+[camera_monitor-4] [INFO] [1796309626.103268444] [camera_monitor]: width=640 height=480 encoding=rgb8 total=395 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309626.223924890] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.80 ms
+[heartbeat_publisher-5] [INFO] [1796309627.020776505] [heartbeat_publisher]: published: Emirali heartbeat #51
+[heartbeat_subscriber-6] [INFO] [1796309627.020894848] [heartbeat_subscriber]: received: Emirali heartbeat #51
+[camera_monitor-4] [INFO] [1796309627.103902414] [camera_monitor]: width=640 height=480 encoding=rgb8 total=404 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309627.224268181] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.59 ms
+[heartbeat_publisher-5] [INFO] [1796309628.020714892] [heartbeat_publisher]: published: Emirali heartbeat #52
+[heartbeat_subscriber-6] [INFO] [1796309628.020969773] [heartbeat_subscriber]: received: Emirali heartbeat #52
+[camera_monitor-4] [INFO] [1796309628.103310510] [camera_monitor]: width=640 height=480 encoding=rgb8 total=412 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309628.223968068] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=5.95 ms
+[heartbeat_publisher-5] [INFO] [1796309629.020055801] [heartbeat_publisher]: published: Emirali heartbeat #53
+[heartbeat_subscriber-6] [INFO] [1796309629.020186267] [heartbeat_subscriber]: received: Emirali heartbeat #53
+[camera_monitor-4] [INFO] [1796309629.103314942] [camera_monitor]: width=640 height=480 encoding=rgb8 total=420 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309629.225258237] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.59 ms
+[heartbeat_publisher-5] [INFO] [1796309630.020007132] [heartbeat_publisher]: published: Emirali heartbeat #54
+[heartbeat_subscriber-6] [INFO] [1796309630.020557421] [heartbeat_subscriber]: received: Emirali heartbeat #54
+[camera_monitor-4] [INFO] [1796309630.103852039] [camera_monitor]: width=640 height=480 encoding=rgb8 total=428 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309630.224965808] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.57 ms
+[heartbeat_publisher-5] [INFO] [1796309631.019955057] [heartbeat_publisher]: published: Emirali heartbeat #55
+[heartbeat_subscriber-6] [INFO] [1796309631.020030439] [heartbeat_subscriber]: received: Emirali heartbeat #55
+[camera_monitor-4] [INFO] [1796309631.103371896] [camera_monitor]: width=640 height=480 encoding=rgb8 total=437 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309631.226457368] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.54 ms
+[heartbeat_publisher-5] [INFO] [1796309632.021469670] [heartbeat_publisher]: published: Emirali heartbeat #56
+[heartbeat_subscriber-6] [INFO] [1796309632.022499153] [heartbeat_subscriber]: received: Emirali heartbeat #56
+[camera_monitor-4] [INFO] [1796309632.105410698] [camera_monitor]: width=640 height=480 encoding=rgb8 total=446 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309632.224016062] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.75 ms
+[heartbeat_publisher-5] [INFO] [1796309633.020005398] [heartbeat_publisher]: published: Emirali heartbeat #57
+[heartbeat_subscriber-6] [INFO] [1796309633.020111809] [heartbeat_subscriber]: received: Emirali heartbeat #57
+[camera_monitor-4] [INFO] [1796309633.103545730] [camera_monitor]: width=640 height=480 encoding=rgb8 total=455 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309633.224015093] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.31 ms
+[heartbeat_publisher-5] [INFO] [1796309634.020117674] [heartbeat_publisher]: published: Emirali heartbeat #58
+[heartbeat_subscriber-6] [INFO] [1796309634.020211912] [heartbeat_subscriber]: received: Emirali heartbeat #58
+[camera_monitor-4] [INFO] [1796309634.103429694] [camera_monitor]: width=640 height=480 encoding=rgb8 total=462 rate=7 Hz
+[red_target_detector-9] [INFO] [1796309634.227530934] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.60 ms
+[heartbeat_publisher-5] [INFO] [1796309635.020296504] [heartbeat_publisher]: published: Emirali heartbeat #59
+[heartbeat_subscriber-6] [INFO] [1796309635.020592824] [heartbeat_subscriber]: received: Emirali heartbeat #59
+[camera_monitor-4] [INFO] [1796309635.103424227] [camera_monitor]: width=640 height=480 encoding=rgb8 total=471 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309635.224358638] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.59 ms
+[heartbeat_publisher-5] [INFO] [1796309636.020239250] [heartbeat_publisher]: published: Emirali heartbeat #60
+[heartbeat_subscriber-6] [INFO] [1796309636.020361540] [heartbeat_subscriber]: received: Emirali heartbeat #60
+[camera_monitor-4] [INFO] [1796309636.103419251] [camera_monitor]: width=640 height=480 encoding=rgb8 total=479 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309636.226343489] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.93 ms
+[heartbeat_subscriber-6] [INFO] [1796309637.020304994] [heartbeat_subscriber]: received: Emirali heartbeat #61
+[heartbeat_publisher-5] [INFO] [1796309637.020954370] [heartbeat_publisher]: published: Emirali heartbeat #61
+[camera_monitor-4] [INFO] [1796309637.103405426] [camera_monitor]: width=640 height=480 encoding=rgb8 total=488 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309637.224077701] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.25 ms
+[heartbeat_publisher-5] [INFO] [1796309638.020103688] [heartbeat_publisher]: published: Emirali heartbeat #62
+[heartbeat_subscriber-6] [INFO] [1796309638.020328342] [heartbeat_subscriber]: received: Emirali heartbeat #62
+[camera_monitor-4] [INFO] [1796309638.103485311] [camera_monitor]: width=640 height=480 encoding=rgb8 total=496 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309638.224113212] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.99 ms
+[heartbeat_subscriber-6] [INFO] [1796309639.021579008] [heartbeat_subscriber]: received: Emirali heartbeat #63
+[heartbeat_publisher-5] [INFO] [1796309639.022299368] [heartbeat_publisher]: published: Emirali heartbeat #63
+[camera_monitor-4] [INFO] [1796309639.105451748] [camera_monitor]: width=640 height=480 encoding=rgb8 total=505 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309639.224192966] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.49 ms
+[heartbeat_subscriber-6] [INFO] [1796309640.020277574] [heartbeat_subscriber]: received: Emirali heartbeat #64
+[heartbeat_publisher-5] [INFO] [1796309640.020335172] [heartbeat_publisher]: published: Emirali heartbeat #64
+[camera_monitor-4] [INFO] [1796309640.103777821] [camera_monitor]: width=640 height=480 encoding=rgb8 total=513 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309640.225110152] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.27 ms
+[heartbeat_publisher-5] [INFO] [1796309641.020472365] [heartbeat_publisher]: published: Emirali heartbeat #65
+[heartbeat_subscriber-6] [INFO] [1796309641.020589186] [heartbeat_subscriber]: received: Emirali heartbeat #65
+[camera_monitor-4] [INFO] [1796309641.104464291] [camera_monitor]: width=640 height=480 encoding=rgb8 total=522 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309641.224204877] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.94 ms
+[heartbeat_publisher-5] [INFO] [1796309642.020137577] [heartbeat_publisher]: published: Emirali heartbeat #66
+[heartbeat_subscriber-6] [INFO] [1796309642.021162122] [heartbeat_subscriber]: received: Emirali heartbeat #66
+[camera_monitor-4] [INFO] [1796309642.106359143] [camera_monitor]: width=640 height=480 encoding=rgb8 total=530 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309642.227800891] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=5.01 ms
+[heartbeat_publisher-5] [INFO] [1796309643.020112814] [heartbeat_publisher]: published: Emirali heartbeat #67
+[heartbeat_subscriber-6] [INFO] [1796309643.020257226] [heartbeat_subscriber]: received: Emirali heartbeat #67
+[camera_monitor-4] [INFO] [1796309643.104440644] [camera_monitor]: width=640 height=480 encoding=rgb8 total=539 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309643.224602395] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.23 ms
+[heartbeat_publisher-5] [INFO] [1796309644.020170627] [heartbeat_publisher]: published: Emirali heartbeat #68
+[heartbeat_subscriber-6] [INFO] [1796309644.020300732] [heartbeat_subscriber]: received: Emirali heartbeat #68
+[camera_monitor-4] [INFO] [1796309644.103558351] [camera_monitor]: width=640 height=480 encoding=rgb8 total=548 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309644.228633110] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.19 ms
+[heartbeat_subscriber-6] [INFO] [1796309645.020260279] [heartbeat_subscriber]: received: Emirali heartbeat #69
+[heartbeat_publisher-5] [INFO] [1796309645.021296897] [heartbeat_publisher]: published: Emirali heartbeat #69
+[camera_monitor-4] [INFO] [1796309645.104450530] [camera_monitor]: width=640 height=480 encoding=rgb8 total=556 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309645.224400681] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.03 ms
+[heartbeat_publisher-5] [INFO] [1796309646.020503252] [heartbeat_publisher]: published: Emirali heartbeat #70
+[heartbeat_subscriber-6] [INFO] [1796309646.020644820] [heartbeat_subscriber]: received: Emirali heartbeat #70
+[camera_monitor-4] [INFO] [1796309646.103652667] [camera_monitor]: width=640 height=480 encoding=rgb8 total=565 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309646.224215305] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.52 ms
+[heartbeat_subscriber-6] [INFO] [1796309647.020243305] [heartbeat_subscriber]: received: Emirali heartbeat #71
+[heartbeat_publisher-5] [INFO] [1796309647.020311945] [heartbeat_publisher]: published: Emirali heartbeat #71
+[camera_monitor-4] [INFO] [1796309647.103585874] [camera_monitor]: width=640 height=480 encoding=rgb8 total=574 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309647.224420406] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.42 ms
+[heartbeat_subscriber-6] [INFO] [1796309648.020296089] [heartbeat_subscriber]: received: Emirali heartbeat #72
+[heartbeat_publisher-5] [INFO] [1796309648.020358226] [heartbeat_publisher]: published: Emirali heartbeat #72
+[camera_monitor-4] [INFO] [1796309648.104617366] [camera_monitor]: width=640 height=480 encoding=rgb8 total=583 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309648.224956512] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.07 ms
+[heartbeat_subscriber-6] [INFO] [1796309649.020555592] [heartbeat_subscriber]: received: Emirali heartbeat #73
+[heartbeat_publisher-5] [INFO] [1796309649.020620154] [heartbeat_publisher]: published: Emirali heartbeat #73
+[camera_monitor-4] [INFO] [1796309649.103661204] [camera_monitor]: width=640 height=480 encoding=rgb8 total=591 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309649.224217981] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=2.76 ms
+[heartbeat_subscriber-6] [INFO] [1796309650.020325552] [heartbeat_subscriber]: received: Emirali heartbeat #74
+[heartbeat_publisher-5] [INFO] [1796309650.020424849] [heartbeat_publisher]: published: Emirali heartbeat #74
+[camera_monitor-4] [INFO] [1796309650.103699711] [camera_monitor]: width=640 height=480 encoding=rgb8 total=600 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309650.228483721] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.02 ms
+[heartbeat_publisher-5] [INFO] [1796309651.020735820] [heartbeat_publisher]: published: Emirali heartbeat #75
+[heartbeat_subscriber-6] [INFO] [1796309651.021427306] [heartbeat_subscriber]: received: Emirali heartbeat #75
+[camera_monitor-4] [INFO] [1796309651.103632367] [camera_monitor]: width=640 height=480 encoding=rgb8 total=608 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309651.224278243] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=5.68 ms
+[heartbeat_subscriber-6] [INFO] [1796309652.020432050] [heartbeat_subscriber]: received: Emirali heartbeat #76
+[heartbeat_publisher-5] [INFO] [1796309652.021157650] [heartbeat_publisher]: published: Emirali heartbeat #76
+[camera_monitor-4] [INFO] [1796309652.103644464] [camera_monitor]: width=640 height=480 encoding=rgb8 total=617 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309652.224276223] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.27 ms
+[heartbeat_publisher-5] [INFO] [1796309653.026237357] [heartbeat_publisher]: published: Emirali heartbeat #77
+[heartbeat_subscriber-6] [INFO] [1796309653.026361842] [heartbeat_subscriber]: received: Emirali heartbeat #77
+[camera_monitor-4] [INFO] [1796309653.103667311] [camera_monitor]: width=640 height=480 encoding=rgb8 total=625 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309653.224278451] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.33 ms
+[heartbeat_publisher-5] [INFO] [1796309654.020284790] [heartbeat_publisher]: published: Emirali heartbeat #78
+[heartbeat_subscriber-6] [INFO] [1796309654.020418502] [heartbeat_subscriber]: received: Emirali heartbeat #78
+[camera_monitor-4] [INFO] [1796309654.103665261] [camera_monitor]: width=640 height=480 encoding=rgb8 total=634 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309654.224291719] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.98 ms
+[heartbeat_publisher-5] [INFO] [1796309655.020281567] [heartbeat_publisher]: published: Emirali heartbeat #79
+[heartbeat_subscriber-6] [INFO] [1796309655.020953997] [heartbeat_subscriber]: received: Emirali heartbeat #79
+[camera_monitor-4] [INFO] [1796309655.103723464] [camera_monitor]: width=640 height=480 encoding=rgb8 total=642 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309655.225983187] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.09 ms
+[heartbeat_publisher-5] [INFO] [1796309656.020301709] [heartbeat_publisher]: published: Emirali heartbeat #80
+[heartbeat_subscriber-6] [INFO] [1796309656.020427597] [heartbeat_subscriber]: received: Emirali heartbeat #80
+[camera_monitor-4] [INFO] [1796309656.103885344] [camera_monitor]: width=640 height=480 encoding=rgb8 total=651 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309656.227618089] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.73 ms
+[heartbeat_subscriber-6] [INFO] [1796309657.020424384] [heartbeat_subscriber]: received: Emirali heartbeat #81
+[heartbeat_publisher-5] [INFO] [1796309657.020998579] [heartbeat_publisher]: published: Emirali heartbeat #81
+[camera_monitor-4] [INFO] [1796309657.105426027] [camera_monitor]: width=640 height=480 encoding=rgb8 total=659 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309657.225950794] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.89 ms
+[heartbeat_subscriber-6] [INFO] [1796309658.021538462] [heartbeat_subscriber]: received: Emirali heartbeat #82
+[heartbeat_publisher-5] [INFO] [1796309658.022065177] [heartbeat_publisher]: published: Emirali heartbeat #82
+[camera_monitor-4] [INFO] [1796309658.104730998] [camera_monitor]: width=640 height=480 encoding=rgb8 total=667 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309658.230050429] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.47 ms
+[heartbeat_publisher-5] [INFO] [1796309659.020361744] [heartbeat_publisher]: published: Emirali heartbeat #83
+[heartbeat_subscriber-6] [INFO] [1796309659.021064070] [heartbeat_subscriber]: received: Emirali heartbeat #83
+[camera_monitor-4] [INFO] [1796309659.103735252] [camera_monitor]: width=640 height=480 encoding=rgb8 total=676 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309659.226849869] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.84 ms
+[heartbeat_publisher-5] [INFO] [1796309660.020429856] [heartbeat_publisher]: published: Emirali heartbeat #84
+[heartbeat_subscriber-6] [INFO] [1796309660.020474711] [heartbeat_subscriber]: received: Emirali heartbeat #84
+[camera_monitor-4] [INFO] [1796309660.103754181] [camera_monitor]: width=640 height=480 encoding=rgb8 total=684 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309660.225972766] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.05 ms
+[heartbeat_publisher-5] [INFO] [1796309661.021045062] [heartbeat_publisher]: published: Emirali heartbeat #85
+[heartbeat_subscriber-6] [INFO] [1796309661.021978004] [heartbeat_subscriber]: received: Emirali heartbeat #85
+[camera_monitor-4] [INFO] [1796309661.103744036] [camera_monitor]: width=640 height=480 encoding=rgb8 total=692 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309661.224468239] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.85 ms
+[heartbeat_publisher-5] [INFO] [1796309662.020703811] [heartbeat_publisher]: published: Emirali heartbeat #86
+[heartbeat_subscriber-6] [INFO] [1796309662.021345072] [heartbeat_subscriber]: received: Emirali heartbeat #86
+[camera_monitor-4] [INFO] [1796309662.103774387] [camera_monitor]: width=640 height=480 encoding=rgb8 total=701 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309662.224463594] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.40 ms
+[heartbeat_subscriber-6] [INFO] [1796309663.020474812] [heartbeat_subscriber]: received: Emirali heartbeat #87
+[heartbeat_publisher-5] [INFO] [1796309663.020532190] [heartbeat_publisher]: published: Emirali heartbeat #87
+[camera_monitor-4] [INFO] [1796309663.106558218] [camera_monitor]: width=640 height=480 encoding=rgb8 total=710 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309663.224419204] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.30 ms
+[heartbeat_publisher-5] [INFO] [1796309664.020436814] [heartbeat_publisher]: published: Emirali heartbeat #88
+[heartbeat_subscriber-6] [INFO] [1796309664.021459796] [heartbeat_subscriber]: received: Emirali heartbeat #88
+[camera_monitor-4] [INFO] [1796309664.105436844] [camera_monitor]: width=640 height=480 encoding=rgb8 total=718 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309664.224647569] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.48 ms
+[heartbeat_subscriber-6] [INFO] [1796309665.022094548] [heartbeat_subscriber]: received: Emirali heartbeat #89
+[heartbeat_publisher-5] [INFO] [1796309665.022537555] [heartbeat_publisher]: published: Emirali heartbeat #89
+[camera_monitor-4] [INFO] [1796309665.103810726] [camera_monitor]: width=640 height=480 encoding=rgb8 total=726 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309665.224429651] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.18 ms
+[heartbeat_publisher-5] [INFO] [1796309666.023722456] [heartbeat_publisher]: published: Emirali heartbeat #90
+[heartbeat_subscriber-6] [INFO] [1796309666.023802407] [heartbeat_subscriber]: received: Emirali heartbeat #90
+[camera_monitor-4] [INFO] [1796309666.103810700] [camera_monitor]: width=640 height=480 encoding=rgb8 total=735 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309666.224998319] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.40 ms
+[heartbeat_publisher-5] [INFO] [1796309667.020481179] [heartbeat_publisher]: published: Emirali heartbeat #91
+[heartbeat_subscriber-6] [INFO] [1796309667.020646021] [heartbeat_subscriber]: received: Emirali heartbeat #91
+[camera_monitor-4] [INFO] [1796309667.104330866] [camera_monitor]: width=640 height=480 encoding=rgb8 total=743 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309667.225468470] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.25 ms
+[heartbeat_publisher-5] [INFO] [1796309668.020479840] [heartbeat_publisher]: published: Emirali heartbeat #92
+[heartbeat_subscriber-6] [INFO] [1796309668.020995955] [heartbeat_subscriber]: received: Emirali heartbeat #92
+[camera_monitor-4] [INFO] [1796309668.103849751] [camera_monitor]: width=640 height=480 encoding=rgb8 total=752 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309668.224882798] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.86 ms
+[heartbeat_publisher-5] [INFO] [1796309669.022495250] [heartbeat_publisher]: published: Emirali heartbeat #93
+[heartbeat_subscriber-6] [INFO] [1796309669.023203277] [heartbeat_subscriber]: received: Emirali heartbeat #93
+[camera_monitor-4] [INFO] [1796309669.103828625] [camera_monitor]: width=640 height=480 encoding=rgb8 total=759 rate=7 Hz
+[red_target_detector-9] [INFO] [1796309669.227255432] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.14 ms
+[heartbeat_publisher-5] [INFO] [1796309670.020477524] [heartbeat_publisher]: published: Emirali heartbeat #94
+[heartbeat_subscriber-6] [INFO] [1796309670.020630603] [heartbeat_subscriber]: received: Emirali heartbeat #94
+[camera_monitor-4] [INFO] [1796309670.105457866] [camera_monitor]: width=640 height=480 encoding=rgb8 total=768 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309670.226421050] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.02 ms
+[heartbeat_publisher-5] [INFO] [1796309671.021156059] [heartbeat_publisher]: published: Emirali heartbeat #95
+[heartbeat_subscriber-6] [INFO] [1796309671.021295853] [heartbeat_subscriber]: received: Emirali heartbeat #95
+[camera_monitor-4] [INFO] [1796309671.104330120] [camera_monitor]: width=640 height=480 encoding=rgb8 total=777 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309671.224476111] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.33 ms
+[heartbeat_publisher-5] [INFO] [1796309672.021614749] [heartbeat_publisher]: published: Emirali heartbeat #96
+[heartbeat_subscriber-6] [INFO] [1796309672.021950693] [heartbeat_subscriber]: received: Emirali heartbeat #96
+[camera_monitor-4] [INFO] [1796309672.104484044] [camera_monitor]: width=640 height=480 encoding=rgb8 total=785 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309672.224532762] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.31 ms
+[heartbeat_publisher-5] [INFO] [1796309673.020802549] [heartbeat_publisher]: published: Emirali heartbeat #97
+[heartbeat_subscriber-6] [INFO] [1796309673.021331257] [heartbeat_subscriber]: received: Emirali heartbeat #97
+[camera_monitor-4] [INFO] [1796309673.103919853] [camera_monitor]: width=640 height=480 encoding=rgb8 total=793 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309673.224555539] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.81 ms
+[heartbeat_publisher-5] [INFO] [1796309674.024213193] [heartbeat_publisher]: published: Emirali heartbeat #98
+[heartbeat_subscriber-6] [INFO] [1796309674.025813245] [heartbeat_subscriber]: received: Emirali heartbeat #98
+[camera_monitor-4] [INFO] [1796309674.103930857] [camera_monitor]: width=640 height=480 encoding=rgb8 total=802 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309674.224563007] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.60 ms
+[heartbeat_publisher-5] [INFO] [1796309675.023464733] [heartbeat_publisher]: published: Emirali heartbeat #99
+[heartbeat_subscriber-6] [INFO] [1796309675.023825575] [heartbeat_subscriber]: received: Emirali heartbeat #99
+[camera_monitor-4] [INFO] [1796309675.103940118] [camera_monitor]: width=640 height=480 encoding=rgb8 total=810 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309675.228848473] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.44 ms
+[heartbeat_publisher-5] [INFO] [1796309676.020693303] [heartbeat_publisher]: published: Emirali heartbeat #100
+[heartbeat_subscriber-6] [INFO] [1796309676.021489527] [heartbeat_subscriber]: received: Emirali heartbeat #100
+[camera_monitor-4] [INFO] [1796309676.103956303] [camera_monitor]: width=640 height=480 encoding=rgb8 total=819 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309676.224617367] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=5.83 ms
+[heartbeat_publisher-5] [INFO] [1796309677.020680593] [heartbeat_publisher]: published: Emirali heartbeat #101
+[heartbeat_subscriber-6] [INFO] [1796309677.020809807] [heartbeat_subscriber]: received: Emirali heartbeat #101
+[camera_monitor-4] [INFO] [1796309677.105584621] [camera_monitor]: width=640 height=480 encoding=rgb8 total=827 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309677.224600218] [red_target_detector]: frames=7 detected=no center=(0.0, 0.0) area=0 avg=4.91 ms
+[heartbeat_publisher-5] [INFO] [1796309678.023109454] [heartbeat_publisher]: published: Emirali heartbeat #102
+[heartbeat_subscriber-6] [INFO] [1796309678.023269596] [heartbeat_subscriber]: received: Emirali heartbeat #102
+[camera_monitor-4] [INFO] [1796309678.103988070] [camera_monitor]: width=640 height=480 encoding=rgb8 total=835 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309678.224770804] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.91 ms
+[heartbeat_subscriber-6] [INFO] [1796309679.020755442] [heartbeat_subscriber]: received: Emirali heartbeat #103
+[heartbeat_publisher-5] [INFO] [1796309679.021435046] [heartbeat_publisher]: published: Emirali heartbeat #103
+[camera_monitor-4] [INFO] [1796309679.104078915] [camera_monitor]: width=640 height=480 encoding=rgb8 total=844 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309679.225545721] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.58 ms
+[heartbeat_publisher-5] [INFO] [1796309680.020641671] [heartbeat_publisher]: published: Emirali heartbeat #104
+[heartbeat_subscriber-6] [INFO] [1796309680.020771546] [heartbeat_subscriber]: received: Emirali heartbeat #104
+[camera_monitor-4] [INFO] [1796309680.104004228] [camera_monitor]: width=640 height=480 encoding=rgb8 total=852 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309680.225106035] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.76 ms
+[heartbeat_subscriber-6] [INFO] [1796309681.020775377] [heartbeat_subscriber]: received: Emirali heartbeat #105
+[heartbeat_publisher-5] [INFO] [1796309681.021430625] [heartbeat_publisher]: published: Emirali heartbeat #105
+[camera_monitor-4] [INFO] [1796309681.104021955] [camera_monitor]: width=640 height=480 encoding=rgb8 total=860 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309681.225038060] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.67 ms
+[heartbeat_subscriber-6] [INFO] [1796309682.020739974] [heartbeat_subscriber]: received: Emirali heartbeat #106
+[heartbeat_publisher-5] [INFO] [1796309682.021376586] [heartbeat_publisher]: published: Emirali heartbeat #106
+[camera_monitor-4] [INFO] [1796309682.105032487] [camera_monitor]: width=640 height=480 encoding=rgb8 total=869 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309682.224646154] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.10 ms
+[heartbeat_publisher-5] [INFO] [1796309683.020723417] [heartbeat_publisher]: published: Emirali heartbeat #107
+[heartbeat_subscriber-6] [INFO] [1796309683.020834597] [heartbeat_subscriber]: received: Emirali heartbeat #107
+[camera_monitor-4] [INFO] [1796309683.104042812] [camera_monitor]: width=640 height=480 encoding=rgb8 total=878 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309683.224846135] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.31 ms
+[heartbeat_publisher-5] [INFO] [1796309684.020932054] [heartbeat_publisher]: published: Emirali heartbeat #108
+[heartbeat_subscriber-6] [INFO] [1796309684.021084472] [heartbeat_subscriber]: received: Emirali heartbeat #108
+[camera_monitor-4] [INFO] [1796309684.104044990] [camera_monitor]: width=640 height=480 encoding=rgb8 total=886 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309684.224679544] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.95 ms
+[heartbeat_publisher-5] [INFO] [1796309685.021916217] [heartbeat_publisher]: published: Emirali heartbeat #109
+[heartbeat_subscriber-6] [INFO] [1796309685.022087801] [heartbeat_subscriber]: received: Emirali heartbeat #109
+[camera_monitor-4] [INFO] [1796309685.104057878] [camera_monitor]: width=640 height=480 encoding=rgb8 total=895 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309685.226457305] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.77 ms
+[heartbeat_subscriber-6] [INFO] [1796309686.020780836] [heartbeat_subscriber]: received: Emirali heartbeat #110
+[heartbeat_publisher-5] [INFO] [1796309686.023395584] [heartbeat_publisher]: published: Emirali heartbeat #110
+[camera_monitor-4] [INFO] [1796309686.104087508] [camera_monitor]: width=640 height=480 encoding=rgb8 total=903 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309686.228101464] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.38 ms
+[heartbeat_publisher-5] [INFO] [1796309687.020722099] [heartbeat_publisher]: published: Emirali heartbeat #111
+[heartbeat_subscriber-6] [INFO] [1796309687.022350424] [heartbeat_subscriber]: received: Emirali heartbeat #111
+[camera_monitor-4] [INFO] [1796309687.104548572] [camera_monitor]: width=640 height=480 encoding=rgb8 total=913 rate=10 Hz
+[red_target_detector-9] [INFO] [1796309687.224743867] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.65 ms
+[heartbeat_publisher-5] [INFO] [1796309688.020736049] [heartbeat_publisher]: published: Emirali heartbeat #112
+[heartbeat_subscriber-6] [INFO] [1796309688.021393942] [heartbeat_subscriber]: received: Emirali heartbeat #112
+[camera_monitor-4] [INFO] [1796309688.104113575] [camera_monitor]: width=640 height=480 encoding=rgb8 total=921 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309688.224751705] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.10 ms
+[heartbeat_publisher-5] [INFO] [1796309689.023258246] [heartbeat_publisher]: published: Emirali heartbeat #113
+[heartbeat_subscriber-6] [INFO] [1796309689.024497246] [heartbeat_subscriber]: received: Emirali heartbeat #113
+[camera_monitor-4] [INFO] [1796309689.104148174] [camera_monitor]: width=640 height=480 encoding=rgb8 total=929 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309689.224744465] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.42 ms
+[heartbeat_publisher-5] [INFO] [1796309690.020747088] [heartbeat_publisher]: published: Emirali heartbeat #114
+[heartbeat_subscriber-6] [INFO] [1796309690.020871533] [heartbeat_subscriber]: received: Emirali heartbeat #114
+[camera_monitor-4] [INFO] [1796309690.104137247] [camera_monitor]: width=640 height=480 encoding=rgb8 total=938 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309690.224830532] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.97 ms
+[heartbeat_publisher-5] [INFO] [1796309691.020778150] [heartbeat_publisher]: published: Emirali heartbeat #115
+[heartbeat_subscriber-6] [INFO] [1796309691.021452914] [heartbeat_subscriber]: received: Emirali heartbeat #115
+[camera_monitor-4] [INFO] [1796309691.104188858] [camera_monitor]: width=640 height=480 encoding=rgb8 total=946 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309691.225012589] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.65 ms
+[heartbeat_publisher-5] [INFO] [1796309692.023486238] [heartbeat_publisher]: published: Emirali heartbeat #116
+[heartbeat_subscriber-6] [INFO] [1796309692.025889827] [heartbeat_subscriber]: received: Emirali heartbeat #116
+[camera_monitor-4] [INFO] [1796309692.104172501] [camera_monitor]: width=640 height=480 encoding=rgb8 total=955 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309692.225999827] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.41 ms
+[heartbeat_publisher-5] [INFO] [1796309693.020822892] [heartbeat_publisher]: published: Emirali heartbeat #117
+[heartbeat_subscriber-6] [INFO] [1796309693.020951405] [heartbeat_subscriber]: received: Emirali heartbeat #117
+[camera_monitor-4] [INFO] [1796309693.104174508] [camera_monitor]: width=640 height=480 encoding=rgb8 total=964 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309693.224750913] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.04 ms
+[heartbeat_publisher-5] [INFO] [1796309694.020776388] [heartbeat_publisher]: published: Emirali heartbeat #118
+[heartbeat_subscriber-6] [INFO] [1796309694.020921812] [heartbeat_subscriber]: received: Emirali heartbeat #118
+[camera_monitor-4] [INFO] [1796309694.104168791] [camera_monitor]: width=640 height=480 encoding=rgb8 total=973 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309694.224799488] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=2.80 ms
+[heartbeat_publisher-5] [INFO] [1796309695.020812590] [heartbeat_publisher]: published: Emirali heartbeat #119
+[heartbeat_subscriber-6] [INFO] [1796309695.020996117] [heartbeat_subscriber]: received: Emirali heartbeat #119
+[camera_monitor-4] [INFO] [1796309695.107418813] [camera_monitor]: width=640 height=480 encoding=rgb8 total=981 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309695.225420354] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.77 ms
+[heartbeat_publisher-5] [INFO] [1796309696.020779311] [heartbeat_publisher]: published: Emirali heartbeat #120
+[heartbeat_subscriber-6] [INFO] [1796309696.020942920] [heartbeat_subscriber]: received: Emirali heartbeat #120
+[camera_monitor-4] [INFO] [1796309696.104317540] [camera_monitor]: width=640 height=480 encoding=rgb8 total=990 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309696.224924862] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.84 ms
+[heartbeat_publisher-5] [INFO] [1796309697.021466873] [heartbeat_publisher]: published: Emirali heartbeat #121
+[heartbeat_subscriber-6] [INFO] [1796309697.022220306] [heartbeat_subscriber]: received: Emirali heartbeat #121
+[camera_monitor-4] [INFO] [1796309697.104225510] [camera_monitor]: width=640 height=480 encoding=rgb8 total=998 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309697.228477866] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.54 ms
+[heartbeat_publisher-5] [INFO] [1796309698.020831096] [heartbeat_publisher]: published: Emirali heartbeat #122
+[heartbeat_subscriber-6] [INFO] [1796309698.020958898] [heartbeat_subscriber]: received: Emirali heartbeat #122
+[camera_monitor-4] [INFO] [1796309698.105139810] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1007 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309698.226647273] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.73 ms
+[heartbeat_publisher-5] [INFO] [1796309699.021707755] [heartbeat_publisher]: published: Emirali heartbeat #123
+[heartbeat_subscriber-6] [INFO] [1796309699.021838893] [heartbeat_subscriber]: received: Emirali heartbeat #123
+[camera_monitor-4] [INFO] [1796309699.104205459] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1015 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309699.224878085] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.49 ms
+[heartbeat_publisher-5] [INFO] [1796309700.020976448] [heartbeat_publisher]: published: Emirali heartbeat #124
+[heartbeat_subscriber-6] [INFO] [1796309700.022401970] [heartbeat_subscriber]: received: Emirali heartbeat #124
+[camera_monitor-4] [INFO] [1796309700.106688382] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1023 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309700.224893027] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.51 ms
+[heartbeat_publisher-5] [INFO] [1796309701.020898445] [heartbeat_publisher]: published: Emirali heartbeat #125
+[heartbeat_subscriber-6] [INFO] [1796309701.021031656] [heartbeat_subscriber]: received: Emirali heartbeat #125
+[camera_monitor-4] [INFO] [1796309701.104277152] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1032 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309701.224997107] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.82 ms
+[heartbeat_publisher-5] [INFO] [1796309702.020904590] [heartbeat_publisher]: published: Emirali heartbeat #126
+[heartbeat_subscriber-6] [INFO] [1796309702.021027773] [heartbeat_subscriber]: received: Emirali heartbeat #126
+[camera_monitor-4] [INFO] [1796309702.104794713] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1041 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309702.224928201] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.49 ms
+[heartbeat_publisher-5] [INFO] [1796309703.024330003] [heartbeat_publisher]: published: Emirali heartbeat #127
+[heartbeat_subscriber-6] [INFO] [1796309703.024479795] [heartbeat_subscriber]: received: Emirali heartbeat #127
+[camera_monitor-4] [INFO] [1796309703.104347863] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1049 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309703.224927834] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.74 ms
+[heartbeat_publisher-5] [INFO] [1796309704.021049120] [heartbeat_publisher]: published: Emirali heartbeat #128
+[heartbeat_subscriber-6] [INFO] [1796309704.021408549] [heartbeat_subscriber]: received: Emirali heartbeat #128
+[camera_monitor-4] [INFO] [1796309704.105113813] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1056 rate=7 Hz
+[red_target_detector-9] [INFO] [1796309704.226868082] [red_target_detector]: frames=7 detected=no center=(0.0, 0.0) area=0 avg=3.72 ms
+[heartbeat_publisher-5] [INFO] [1796309705.021151187] [heartbeat_publisher]: published: Emirali heartbeat #129
+[heartbeat_subscriber-6] [INFO] [1796309705.021248481] [heartbeat_subscriber]: received: Emirali heartbeat #129
+[camera_monitor-4] [INFO] [1796309705.104568508] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1065 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309705.224928012] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.05 ms
+[heartbeat_publisher-5] [INFO] [1796309706.022109470] [heartbeat_publisher]: published: Emirali heartbeat #130
+[heartbeat_subscriber-6] [INFO] [1796309706.022243704] [heartbeat_subscriber]: received: Emirali heartbeat #130
+[camera_monitor-4] [INFO] [1796309706.104644825] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1073 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309706.224984412] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.39 ms
+[heartbeat_publisher-5] [INFO] [1796309707.020981334] [heartbeat_publisher]: published: Emirali heartbeat #131
+[heartbeat_subscriber-6] [INFO] [1796309707.021251574] [heartbeat_subscriber]: received: Emirali heartbeat #131
+[camera_monitor-4] [INFO] [1796309707.104334263] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1082 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309707.224983274] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.17 ms
+[heartbeat_publisher-5] [INFO] [1796309708.021209789] [heartbeat_publisher]: published: Emirali heartbeat #132
+[heartbeat_subscriber-6] [INFO] [1796309708.021469139] [heartbeat_subscriber]: received: Emirali heartbeat #132
+[camera_monitor-4] [INFO] [1796309708.105685258] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1090 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309708.225006121] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.17 ms
+[heartbeat_publisher-5] [INFO] [1796309709.021267782] [heartbeat_publisher]: published: Emirali heartbeat #133
+[heartbeat_subscriber-6] [INFO] [1796309709.021380555] [heartbeat_subscriber]: received: Emirali heartbeat #133
+[camera_monitor-4] [INFO] [1796309709.106053557] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1099 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309709.225015132] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.44 ms
+[heartbeat_subscriber-6] [INFO] [1796309710.021188566] [heartbeat_subscriber]: received: Emirali heartbeat #134
+[heartbeat_publisher-5] [INFO] [1796309710.021746640] [heartbeat_publisher]: published: Emirali heartbeat #134
+[camera_monitor-4] [INFO] [1796309710.104429193] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1108 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309710.224977935] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.15 ms
+[heartbeat_publisher-5] [INFO] [1796309711.021158934] [heartbeat_publisher]: published: Emirali heartbeat #135
+[heartbeat_subscriber-6] [INFO] [1796309711.021320068] [heartbeat_subscriber]: received: Emirali heartbeat #135
+[camera_monitor-4] [INFO] [1796309711.104582176] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1117 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309711.225041088] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.27 ms
+[heartbeat_publisher-5] [INFO] [1796309712.021022500] [heartbeat_publisher]: published: Emirali heartbeat #136
+[heartbeat_subscriber-6] [INFO] [1796309712.021151975] [heartbeat_subscriber]: received: Emirali heartbeat #136
+[camera_monitor-4] [INFO] [1796309712.104885122] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1125 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309712.225454182] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.41 ms
+[heartbeat_publisher-5] [INFO] [1796309713.021882899] [heartbeat_publisher]: published: Emirali heartbeat #137
+[heartbeat_subscriber-6] [INFO] [1796309713.022002454] [heartbeat_subscriber]: received: Emirali heartbeat #137
+[camera_monitor-4] [INFO] [1796309713.104539994] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1134 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309713.225013744] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.89 ms
+[heartbeat_publisher-5] [INFO] [1796309714.021074967] [heartbeat_publisher]: published: Emirali heartbeat #138
+[heartbeat_subscriber-6] [INFO] [1796309714.021210182] [heartbeat_subscriber]: received: Emirali heartbeat #138
+[camera_monitor-4] [INFO] [1796309714.104419239] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1142 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309714.225163601] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.21 ms
+[heartbeat_subscriber-6] [INFO] [1796309715.021164379] [heartbeat_subscriber]: received: Emirali heartbeat #139
+[heartbeat_publisher-5] [INFO] [1796309715.021961134] [heartbeat_publisher]: published: Emirali heartbeat #139
+[camera_monitor-4] [INFO] [1796309715.104429232] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1151 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309715.225028379] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.60 ms
+[heartbeat_publisher-5] [INFO] [1796309716.022579165] [heartbeat_publisher]: published: Emirali heartbeat #140
+[heartbeat_subscriber-6] [INFO] [1796309716.025691112] [heartbeat_subscriber]: received: Emirali heartbeat #140
+[camera_monitor-4] [INFO] [1796309716.105469440] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1159 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309716.226211647] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.59 ms
+[heartbeat_publisher-5] [INFO] [1796309717.021138007] [heartbeat_publisher]: published: Emirali heartbeat #141
+[heartbeat_subscriber-6] [INFO] [1796309717.021243887] [heartbeat_subscriber]: received: Emirali heartbeat #141
+[camera_monitor-4] [INFO] [1796309717.104546280] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1167 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309717.225447398] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.36 ms
+[heartbeat_subscriber-6] [INFO] [1796309718.021648254] [heartbeat_subscriber]: received: Emirali heartbeat #142
+[heartbeat_publisher-5] [INFO] [1796309718.022024425] [heartbeat_publisher]: published: Emirali heartbeat #142
+[camera_monitor-4] [INFO] [1796309718.104474439] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1176 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309718.225331833] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=5.10 ms
+[heartbeat_publisher-5] [INFO] [1796309719.022883441] [heartbeat_publisher]: published: Emirali heartbeat #143
+[heartbeat_subscriber-6] [INFO] [1796309719.023067318] [heartbeat_subscriber]: received: Emirali heartbeat #143
+[camera_monitor-4] [INFO] [1796309719.104517784] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1184 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309719.225138893] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.30 ms
+[heartbeat_publisher-5] [INFO] [1796309720.021214673] [heartbeat_publisher]: published: Emirali heartbeat #144
+[heartbeat_subscriber-6] [INFO] [1796309720.021445168] [heartbeat_subscriber]: received: Emirali heartbeat #144
+[camera_monitor-4] [INFO] [1796309720.104538517] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1192 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309720.225143876] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.30 ms
+[heartbeat_publisher-5] [INFO] [1796309721.021444571] [heartbeat_publisher]: published: Emirali heartbeat #145
+[heartbeat_subscriber-6] [INFO] [1796309721.021481511] [heartbeat_subscriber]: received: Emirali heartbeat #145
+[camera_monitor-4] [INFO] [1796309721.104577404] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1200 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309721.227225731] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.15 ms
+[heartbeat_publisher-5] [INFO] [1796309722.021522341] [heartbeat_publisher]: published: Emirali heartbeat #146
+[heartbeat_subscriber-6] [INFO] [1796309722.022427591] [heartbeat_subscriber]: received: Emirali heartbeat #146
+[camera_monitor-4] [INFO] [1796309722.104757288] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1209 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309722.225180663] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.38 ms
+[heartbeat_publisher-5] [INFO] [1796309723.021179648] [heartbeat_publisher]: published: Emirali heartbeat #147
+[heartbeat_subscriber-6] [INFO] [1796309723.021316246] [heartbeat_subscriber]: received: Emirali heartbeat #147
+[camera_monitor-4] [INFO] [1796309723.104567573] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1217 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309723.225248174] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.35 ms
+[heartbeat_publisher-5] [INFO] [1796309724.021198808] [heartbeat_publisher]: published: Emirali heartbeat #148
+[heartbeat_subscriber-6] [INFO] [1796309724.022003879] [heartbeat_subscriber]: received: Emirali heartbeat #148
+[camera_monitor-4] [INFO] [1796309724.104587585] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1225 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309724.225430953] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.05 ms
+[heartbeat_publisher-5] [INFO] [1796309725.021526180] [heartbeat_publisher]: published: Emirali heartbeat #149
+[heartbeat_subscriber-6] [INFO] [1796309725.021630818] [heartbeat_subscriber]: received: Emirali heartbeat #149
+[camera_monitor-4] [INFO] [1796309725.104771897] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1233 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309725.225548489] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=5.78 ms
+[heartbeat_publisher-5] [INFO] [1796309726.021238240] [heartbeat_publisher]: published: Emirali heartbeat #150
+[heartbeat_subscriber-6] [INFO] [1796309726.021407149] [heartbeat_subscriber]: received: Emirali heartbeat #150
+[camera_monitor-4] [INFO] [1796309726.104607790] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1241 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309726.226817339] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.15 ms
+[heartbeat_publisher-5] [INFO] [1796309727.021228055] [heartbeat_publisher]: published: Emirali heartbeat #151
+[heartbeat_subscriber-6] [INFO] [1796309727.022039296] [heartbeat_subscriber]: received: Emirali heartbeat #151
+[camera_monitor-4] [INFO] [1796309727.104897431] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1250 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309727.225198596] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.02 ms
+[heartbeat_subscriber-6] [INFO] [1796309728.023685028] [heartbeat_subscriber]: received: Emirali heartbeat #152
+[heartbeat_publisher-5] [INFO] [1796309728.023752656] [heartbeat_publisher]: published: Emirali heartbeat #152
+[camera_monitor-4] [INFO] [1796309728.104647673] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1258 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309728.225260216] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.03 ms
+[heartbeat_subscriber-6] [INFO] [1796309729.021372254] [heartbeat_subscriber]: received: Emirali heartbeat #153
+[heartbeat_publisher-5] [INFO] [1796309729.022041448] [heartbeat_publisher]: published: Emirali heartbeat #153
+[camera_monitor-4] [INFO] [1796309729.104642938] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1267 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309729.226028290] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.26 ms
+[heartbeat_subscriber-6] [INFO] [1796309730.025891342] [heartbeat_subscriber]: received: Emirali heartbeat #154
+[heartbeat_publisher-5] [INFO] [1796309730.026272021] [heartbeat_publisher]: published: Emirali heartbeat #154
+[camera_monitor-4] [INFO] [1796309730.104774781] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1275 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309730.225289068] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.92 ms
+[heartbeat_publisher-5] [INFO] [1796309731.023398438] [heartbeat_publisher]: published: Emirali heartbeat #155
+[heartbeat_subscriber-6] [INFO] [1796309731.023585361] [heartbeat_subscriber]: received: Emirali heartbeat #155
+[camera_monitor-4] [INFO] [1796309731.104730581] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1282 rate=7 Hz
+[red_target_detector-9] [INFO] [1796309731.225319188] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.47 ms
+[heartbeat_publisher-5] [INFO] [1796309732.021346277] [heartbeat_publisher]: published: Emirali heartbeat #156
+[heartbeat_subscriber-6] [INFO] [1796309732.022129536] [heartbeat_subscriber]: received: Emirali heartbeat #156
+[camera_monitor-4] [INFO] [1796309732.104676312] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1291 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309732.225283915] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.44 ms
+[heartbeat_publisher-5] [INFO] [1796309733.021313498] [heartbeat_publisher]: published: Emirali heartbeat #157
+[heartbeat_subscriber-6] [INFO] [1796309733.022291796] [heartbeat_subscriber]: received: Emirali heartbeat #157
+[camera_monitor-4] [INFO] [1796309733.110420524] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1299 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309733.226420466] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.33 ms
+[heartbeat_publisher-5] [INFO] [1796309734.021457594] [heartbeat_publisher]: published: Emirali heartbeat #158
+[heartbeat_subscriber-6] [INFO] [1796309734.021829607] [heartbeat_subscriber]: received: Emirali heartbeat #158
+[camera_monitor-4] [INFO] [1796309734.104664708] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1308 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309734.225345349] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=3.99 ms
+[heartbeat_publisher-5] [INFO] [1796309735.022291663] [heartbeat_publisher]: published: Emirali heartbeat #159
+[heartbeat_subscriber-6] [INFO] [1796309735.022438230] [heartbeat_subscriber]: received: Emirali heartbeat #159
+[camera_monitor-4] [INFO] [1796309735.104738411] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1316 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309735.225482301] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.84 ms
+[heartbeat_publisher-5] [INFO] [1796309736.022972833] [heartbeat_publisher]: published: Emirali heartbeat #160
+[heartbeat_subscriber-6] [INFO] [1796309736.023110062] [heartbeat_subscriber]: received: Emirali heartbeat #160
+[camera_monitor-4] [INFO] [1796309736.106262984] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1324 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309736.226289399] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.34 ms
+[heartbeat_publisher-5] [INFO] [1796309737.021462895] [heartbeat_publisher]: published: Emirali heartbeat #161
+[heartbeat_subscriber-6] [INFO] [1796309737.021638417] [heartbeat_subscriber]: received: Emirali heartbeat #161
+[camera_monitor-4] [INFO] [1796309737.109015435] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1333 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309737.225371049] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=3.51 ms
+[heartbeat_publisher-5] [INFO] [1796309738.021375995] [heartbeat_publisher]: published: Emirali heartbeat #162
+[heartbeat_subscriber-6] [INFO] [1796309738.021503656] [heartbeat_subscriber]: received: Emirali heartbeat #162
+[camera_monitor-4] [INFO] [1796309738.104776654] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1342 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309738.226225917] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.15 ms
+[heartbeat_publisher-5] [INFO] [1796309739.023921777] [heartbeat_publisher]: published: Emirali heartbeat #163
+[heartbeat_subscriber-6] [INFO] [1796309739.024088672] [heartbeat_subscriber]: received: Emirali heartbeat #163
+[camera_monitor-4] [INFO] [1796309739.107814735] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1350 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309739.225447190] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.71 ms
+[heartbeat_publisher-5] [INFO] [1796309740.021648898] [heartbeat_publisher]: published: Emirali heartbeat #164
+[heartbeat_subscriber-6] [INFO] [1796309740.021823097] [heartbeat_subscriber]: received: Emirali heartbeat #164
+[camera_monitor-4] [INFO] [1796309740.104771262] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1358 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309740.225414933] [red_target_detector]: frames=8 detected=no center=(0.0, 0.0) area=0 avg=4.36 ms
+[heartbeat_publisher-5] [INFO] [1796309741.021541439] [heartbeat_publisher]: published: Emirali heartbeat #165
+[heartbeat_subscriber-6] [INFO] [1796309741.022115092] [heartbeat_subscriber]: received: Emirali heartbeat #165
+[camera_monitor-4] [INFO] [1796309741.104735378] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1367 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309741.225412903] [red_target_detector]: frames=9 detected=no center=(0.0, 0.0) area=0 avg=4.61 ms
+[heartbeat_publisher-5] [INFO] [1796309742.022260811] [heartbeat_publisher]: published: Emirali heartbeat #166
+[heartbeat_subscriber-6] [INFO] [1796309742.023464534] [heartbeat_subscriber]: received: Emirali heartbeat #166
+[camera_monitor-4] [INFO] [1796309742.104817817] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1375 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309742.227243694] [red_target_detector]: frames=8 detected=yes center=(175.0, 240.0) area=6854 avg=4.26 ms
+[heartbeat_subscriber-6] [INFO] [1796309743.021501842] [heartbeat_subscriber]: received: Emirali heartbeat #167
+[heartbeat_publisher-5] [INFO] [1796309743.022034027] [heartbeat_publisher]: published: Emirali heartbeat #167
+[camera_monitor-4] [INFO] [1796309743.104825205] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1383 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309743.225426676] [red_target_detector]: frames=8 detected=yes center=(260.0, 240.0) area=6081 avg=3.73 ms
+[heartbeat_subscriber-6] [INFO] [1796309744.021568491] [heartbeat_subscriber]: received: Emirali heartbeat #168
+[heartbeat_publisher-5] [INFO] [1796309744.021636019] [heartbeat_publisher]: published: Emirali heartbeat #168
+[camera_monitor-4] [INFO] [1796309744.104830168] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1392 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309744.225419386] [red_target_detector]: frames=9 detected=yes center=(295.5, 240.0) area=6012 avg=3.45 ms
+[heartbeat_subscriber-6] [INFO] [1796309745.021579706] [heartbeat_subscriber]: received: Emirali heartbeat #169
+[heartbeat_publisher-5] [INFO] [1796309745.022139233] [heartbeat_publisher]: published: Emirali heartbeat #169
+[camera_monitor-4] [INFO] [1796309745.105465722] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1401 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309745.225479403] [red_target_detector]: frames=9 detected=yes center=(302.5, 240.0) area=6451 avg=3.23 ms
+[heartbeat_subscriber-6] [INFO] [1796309746.021551456] [heartbeat_subscriber]: received: Emirali heartbeat #170
+[heartbeat_publisher-5] [INFO] [1796309746.023981505] [heartbeat_publisher]: published: Emirali heartbeat #170
+[camera_monitor-4] [INFO] [1796309746.105630537] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1409 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309746.227677338] [red_target_detector]: frames=8 detected=yes center=(317.0, 240.0) area=6920 avg=3.37 ms
+[heartbeat_publisher-5] [INFO] [1796309747.021472030] [heartbeat_publisher]: published: Emirali heartbeat #171
+[heartbeat_subscriber-6] [INFO] [1796309747.021588901] [heartbeat_subscriber]: received: Emirali heartbeat #171
+[camera_monitor-4] [INFO] [1796309747.104871597] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1417 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309747.225532952] [red_target_detector]: frames=8 detected=yes center=(334.5, 240.0) area=7467 avg=3.74 ms
+[heartbeat_publisher-5] [INFO] [1796309748.022435373] [heartbeat_publisher]: published: Emirali heartbeat #172
+[heartbeat_subscriber-6] [INFO] [1796309748.022569857] [heartbeat_subscriber]: received: Emirali heartbeat #172
+[camera_monitor-4] [INFO] [1796309748.106415396] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1425 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309748.225513549] [red_target_detector]: frames=9 detected=yes center=(344.0, 240.0) area=7970 avg=4.69 ms
+[heartbeat_publisher-5] [INFO] [1796309749.021524306] [heartbeat_publisher]: published: Emirali heartbeat #173
+[heartbeat_subscriber-6] [INFO] [1796309749.021670533] [heartbeat_subscriber]: received: Emirali heartbeat #173
+[camera_monitor-4] [INFO] [1796309749.107175145] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1434 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309749.231427681] [red_target_detector]: frames=8 detected=yes center=(346.5, 240.0) area=8430 avg=4.15 ms
+[heartbeat_publisher-5] [INFO] [1796309750.021852430] [heartbeat_publisher]: published: Emirali heartbeat #174
+[heartbeat_subscriber-6] [INFO] [1796309750.022073447] [heartbeat_subscriber]: received: Emirali heartbeat #174
+[camera_monitor-4] [INFO] [1796309750.104890284] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1442 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309750.225657989] [red_target_detector]: frames=8 detected=yes center=(345.5, 240.0) area=8823 avg=4.98 ms
+[heartbeat_publisher-5] [INFO] [1796309751.022518852] [heartbeat_publisher]: published: Emirali heartbeat #175
+[heartbeat_subscriber-6] [INFO] [1796309751.022736313] [heartbeat_subscriber]: received: Emirali heartbeat #175
+[camera_monitor-4] [INFO] [1796309751.111419808] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1450 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309751.225643005] [red_target_detector]: frames=8 detected=yes center=(344.0, 240.0) area=9340 avg=4.01 ms
+[heartbeat_publisher-5] [INFO] [1796309752.021668790] [heartbeat_publisher]: published: Emirali heartbeat #176
+[heartbeat_subscriber-6] [INFO] [1796309752.021769000] [heartbeat_subscriber]: received: Emirali heartbeat #176
+[camera_monitor-4] [INFO] [1796309752.104944664] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1458 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309752.226043675] [red_target_detector]: frames=8 detected=yes center=(346.0, 240.0) area=9826 avg=3.86 ms
+[heartbeat_publisher-5] [INFO] [1796309753.021635401] [heartbeat_publisher]: published: Emirali heartbeat #177
+[heartbeat_subscriber-6] [INFO] [1796309753.021854615] [heartbeat_subscriber]: received: Emirali heartbeat #177
+[camera_monitor-4] [INFO] [1796309753.104949357] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1467 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309753.226419358] [red_target_detector]: frames=9 detected=yes center=(345.0, 240.0) area=10552 avg=4.05 ms
+[heartbeat_subscriber-6] [INFO] [1796309754.021778796] [heartbeat_subscriber]: received: Emirali heartbeat #178
+[heartbeat_publisher-5] [INFO] [1796309754.022763185] [heartbeat_publisher]: published: Emirali heartbeat #178
+[camera_monitor-4] [INFO] [1796309754.106511260] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1475 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309754.225548277] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=11219 avg=4.45 ms
+[heartbeat_publisher-5] [INFO] [1796309755.022370006] [heartbeat_publisher]: published: Emirali heartbeat #179
+[heartbeat_subscriber-6] [INFO] [1796309755.022516793] [heartbeat_subscriber]: received: Emirali heartbeat #179
+[camera_monitor-4] [INFO] [1796309755.105137269] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1483 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309755.225622641] [red_target_detector]: frames=8 detected=yes center=(345.0, 240.0) area=12319 avg=5.13 ms
+[heartbeat_publisher-5] [INFO] [1796309756.022458266] [heartbeat_publisher]: published: Emirali heartbeat #180
+[heartbeat_subscriber-6] [INFO] [1796309756.022543838] [heartbeat_subscriber]: received: Emirali heartbeat #180
+[camera_monitor-4] [INFO] [1796309756.105234596] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1491 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309756.225635209] [red_target_detector]: frames=9 detected=yes center=(345.0, 240.0) area=13610 avg=3.86 ms
+[heartbeat_publisher-5] [INFO] [1796309757.021617723] [heartbeat_publisher]: published: Emirali heartbeat #181
+[heartbeat_subscriber-6] [INFO] [1796309757.021743380] [heartbeat_subscriber]: received: Emirali heartbeat #181
+[camera_monitor-4] [INFO] [1796309757.104999737] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1500 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309757.225612750] [red_target_detector]: frames=8 detected=yes center=(345.0, 240.0) area=15040 avg=4.07 ms
+[heartbeat_subscriber-6] [INFO] [1796309758.022216958] [heartbeat_subscriber]: received: Emirali heartbeat #182
+[heartbeat_publisher-5] [INFO] [1796309758.022813475] [heartbeat_publisher]: published: Emirali heartbeat #182
+[camera_monitor-4] [INFO] [1796309758.107203743] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1508 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309758.225628163] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=16435 avg=4.35 ms
+[heartbeat_publisher-5] [INFO] [1796309759.025433917] [heartbeat_publisher]: published: Emirali heartbeat #183
+[heartbeat_subscriber-6] [INFO] [1796309759.026777775] [heartbeat_subscriber]: received: Emirali heartbeat #183
+[camera_monitor-4] [INFO] [1796309759.105026956] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1515 rate=7 Hz
+[red_target_detector-9] [INFO] [1796309759.225656751] [red_target_detector]: frames=7 detected=yes center=(346.0, 240.0) area=18223 avg=5.21 ms
+[heartbeat_publisher-5] [INFO] [1796309760.021679531] [heartbeat_publisher]: published: Emirali heartbeat #184
+[heartbeat_subscriber-6] [INFO] [1796309760.021845334] [heartbeat_subscriber]: received: Emirali heartbeat #184
+[camera_monitor-4] [INFO] [1796309760.105039613] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1524 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309760.225666252] [red_target_detector]: frames=8 detected=yes center=(345.5, 240.0) area=20219 avg=4.60 ms
+[heartbeat_subscriber-6] [INFO] [1796309761.022116249] [heartbeat_subscriber]: received: Emirali heartbeat #185
+[heartbeat_publisher-5] [INFO] [1796309761.022192784] [heartbeat_publisher]: published: Emirali heartbeat #185
+[camera_monitor-4] [INFO] [1796309761.105071978] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1532 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309761.228951190] [red_target_detector]: frames=9 detected=yes center=(345.0, 240.0) area=23272 avg=2.93 ms
+[heartbeat_publisher-5] [INFO] [1796309762.022396733] [heartbeat_publisher]: published: Emirali heartbeat #186
+[heartbeat_subscriber-6] [INFO] [1796309762.022545764] [heartbeat_subscriber]: received: Emirali heartbeat #186
+[camera_monitor-4] [INFO] [1796309762.105036665] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1540 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309762.225694243] [red_target_detector]: frames=8 detected=yes center=(346.0, 240.0) area=26492 avg=3.17 ms
+[heartbeat_publisher-5] [INFO] [1796309763.021762779] [heartbeat_publisher]: published: Emirali heartbeat #187
+[heartbeat_subscriber-6] [INFO] [1796309763.021787847] [heartbeat_subscriber]: received: Emirali heartbeat #187
+[camera_monitor-4] [INFO] [1796309763.105921350] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1548 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309763.226324126] [red_target_detector]: frames=8 detected=yes center=(344.0, 240.0) area=29322 avg=4.18 ms
+[heartbeat_subscriber-6] [INFO] [1796309764.021857862] [heartbeat_subscriber]: received: Emirali heartbeat #188
+[heartbeat_publisher-5] [INFO] [1796309764.022957780] [heartbeat_publisher]: published: Emirali heartbeat #188
+[camera_monitor-4] [INFO] [1796309764.108160592] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1556 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309764.227821548] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=32367 avg=4.37 ms
+[heartbeat_publisher-5] [INFO] [1796309765.021735916] [heartbeat_publisher]: published: Emirali heartbeat #189
+[heartbeat_subscriber-6] [INFO] [1796309765.021830765] [heartbeat_subscriber]: received: Emirali heartbeat #189
+[camera_monitor-4] [INFO] [1796309765.105102030] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1565 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309765.228624077] [red_target_detector]: frames=9 detected=yes center=(344.5, 240.0) area=33803 avg=4.53 ms
+[heartbeat_publisher-5] [INFO] [1796309766.021750948] [heartbeat_publisher]: published: Emirali heartbeat #190
+[heartbeat_subscriber-6] [INFO] [1796309766.021888808] [heartbeat_subscriber]: received: Emirali heartbeat #190
+[camera_monitor-4] [INFO] [1796309766.105581770] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1573 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309766.226254726] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=3.19 ms
+[heartbeat_subscriber-6] [INFO] [1796309767.021955388] [heartbeat_subscriber]: received: Emirali heartbeat #191
+[heartbeat_publisher-5] [INFO] [1796309767.022061318] [heartbeat_publisher]: published: Emirali heartbeat #191
+[camera_monitor-4] [INFO] [1796309767.105183551] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1581 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309767.227018392] [red_target_detector]: frames=7 detected=yes center=(344.5, 240.0) area=33803 avg=3.57 ms
+[heartbeat_publisher-5] [INFO] [1796309768.021871063] [heartbeat_publisher]: published: Emirali heartbeat #192
+[heartbeat_subscriber-6] [INFO] [1796309768.022098883] [heartbeat_subscriber]: received: Emirali heartbeat #192
+[camera_monitor-4] [INFO] [1796309768.105149821] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1589 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309768.225807740] [red_target_detector]: frames=9 detected=yes center=(344.5, 240.0) area=33803 avg=3.38 ms
+[heartbeat_publisher-5] [INFO] [1796309769.021820250] [heartbeat_publisher]: published: Emirali heartbeat #193
+[heartbeat_subscriber-6] [INFO] [1796309769.022503831] [heartbeat_subscriber]: received: Emirali heartbeat #193
+[camera_monitor-4] [INFO] [1796309769.105174532] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1597 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309769.225842248] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=4.72 ms
+[heartbeat_subscriber-6] [INFO] [1796309770.021868104] [heartbeat_subscriber]: received: Emirali heartbeat #194
+[heartbeat_publisher-5] [INFO] [1796309770.021930643] [heartbeat_publisher]: published: Emirali heartbeat #194
+[camera_monitor-4] [INFO] [1796309770.105171961] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1605 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309770.227413970] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=3.33 ms
+[heartbeat_subscriber-6] [INFO] [1796309771.024276446] [heartbeat_subscriber]: received: Emirali heartbeat #195
+[heartbeat_publisher-5] [INFO] [1796309771.024776180] [heartbeat_publisher]: published: Emirali heartbeat #195
+[camera_monitor-4] [INFO] [1796309771.105202612] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1613 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309771.228952409] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=3.91 ms
+[heartbeat_publisher-5] [INFO] [1796309772.023010690] [heartbeat_publisher]: published: Emirali heartbeat #196
+[heartbeat_subscriber-6] [INFO] [1796309772.023188816] [heartbeat_subscriber]: received: Emirali heartbeat #196
+[camera_monitor-4] [INFO] [1796309772.105207084] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1621 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309772.227451058] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=4.72 ms
+[heartbeat_publisher-5] [INFO] [1796309773.021862305] [heartbeat_publisher]: published: Emirali heartbeat #197
+[heartbeat_subscriber-6] [INFO] [1796309773.021971170] [heartbeat_subscriber]: received: Emirali heartbeat #197
+[camera_monitor-4] [INFO] [1796309773.105417896] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1630 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309773.225863894] [red_target_detector]: frames=9 detected=yes center=(344.5, 240.0) area=33803 avg=3.76 ms
+[heartbeat_publisher-5] [INFO] [1796309774.026480289] [heartbeat_publisher]: published: Emirali heartbeat #198
+[heartbeat_subscriber-6] [INFO] [1796309774.026557004] [heartbeat_subscriber]: received: Emirali heartbeat #198
+[camera_monitor-4] [INFO] [1796309774.105925739] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1638 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309774.225831206] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=3.65 ms
+[heartbeat_publisher-5] [INFO] [1796309775.021838197] [heartbeat_publisher]: published: Emirali heartbeat #199
+[heartbeat_subscriber-6] [INFO] [1796309775.021917196] [heartbeat_subscriber]: received: Emirali heartbeat #199
+[camera_monitor-4] [INFO] [1796309775.105232484] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1646 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309775.227734404] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=4.89 ms
+[heartbeat_publisher-5] [INFO] [1796309776.021878817] [heartbeat_publisher]: published: Emirali heartbeat #200
+[heartbeat_subscriber-6] [INFO] [1796309776.024708621] [heartbeat_subscriber]: received: Emirali heartbeat #200
+[camera_monitor-4] [INFO] [1796309776.105613187] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1654 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309776.225872392] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=5.30 ms
+[heartbeat_publisher-5] [INFO] [1796309777.021864955] [heartbeat_publisher]: published: Emirali heartbeat #201
+[heartbeat_subscriber-6] [INFO] [1796309777.022172886] [heartbeat_subscriber]: received: Emirali heartbeat #201
+[camera_monitor-4] [INFO] [1796309777.105245285] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1663 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309777.228413063] [red_target_detector]: frames=9 detected=yes center=(344.5, 240.0) area=33803 avg=3.93 ms
+[heartbeat_publisher-5] [INFO] [1796309778.022950809] [heartbeat_publisher]: published: Emirali heartbeat #202
+[heartbeat_subscriber-6] [INFO] [1796309778.023638378] [heartbeat_subscriber]: received: Emirali heartbeat #202
+[camera_monitor-4] [INFO] [1796309778.105273913] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1671 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309778.225900131] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=4.51 ms
+[heartbeat_publisher-5] [INFO] [1796309779.021883417] [heartbeat_publisher]: published: Emirali heartbeat #203
+[heartbeat_subscriber-6] [INFO] [1796309779.022063377] [heartbeat_subscriber]: received: Emirali heartbeat #203
+[camera_monitor-4] [INFO] [1796309779.106417406] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1679 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309779.225874136] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=3.65 ms
+[heartbeat_subscriber-6] [INFO] [1796309780.022094009] [heartbeat_subscriber]: received: Emirali heartbeat #204
+[heartbeat_publisher-5] [INFO] [1796309780.022661791] [heartbeat_publisher]: published: Emirali heartbeat #204
+[camera_monitor-4] [INFO] [1796309780.105263581] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1688 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309780.225922221] [red_target_detector]: frames=9 detected=yes center=(344.5, 240.0) area=33803 avg=4.43 ms
+[heartbeat_publisher-5] [INFO] [1796309781.021944330] [heartbeat_publisher]: published: Emirali heartbeat #205
+[heartbeat_subscriber-6] [INFO] [1796309781.022660803] [heartbeat_subscriber]: received: Emirali heartbeat #205
+[camera_monitor-4] [INFO] [1796309781.105307598] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1697 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309781.225939287] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=4.08 ms
+[heartbeat_subscriber-6] [INFO] [1796309782.022103544] [heartbeat_subscriber]: received: Emirali heartbeat #206
+[heartbeat_publisher-5] [INFO] [1796309782.023014875] [heartbeat_publisher]: published: Emirali heartbeat #206
+[camera_monitor-4] [INFO] [1796309782.105290049] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1705 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309782.225954509] [red_target_detector]: frames=9 detected=yes center=(344.5, 240.0) area=33803 avg=3.71 ms
+[heartbeat_publisher-5] [INFO] [1796309783.022458638] [heartbeat_publisher]: published: Emirali heartbeat #207
+[heartbeat_subscriber-6] [INFO] [1796309783.025085219] [heartbeat_subscriber]: received: Emirali heartbeat #207
+[camera_monitor-4] [INFO] [1796309783.105413305] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1713 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309783.225946057] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=4.23 ms
+[heartbeat_publisher-5] [INFO] [1796309784.022019473] [heartbeat_publisher]: published: Emirali heartbeat #208
+[heartbeat_subscriber-6] [INFO] [1796309784.022627661] [heartbeat_subscriber]: received: Emirali heartbeat #208
+[camera_monitor-4] [INFO] [1796309784.105369105] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1721 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309784.225937615] [red_target_detector]: frames=8 detected=yes center=(344.5, 240.0) area=33803 avg=2.82 ms
+[heartbeat_publisher-5] [INFO] [1796309785.022962067] [heartbeat_publisher]: published: Emirali heartbeat #209
+[heartbeat_subscriber-6] [INFO] [1796309785.023348416] [heartbeat_subscriber]: received: Emirali heartbeat #209
+[camera_monitor-4] [INFO] [1796309785.105371063] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1730 rate=9 Hz
+[red_target_detector-9] [INFO] [1796309785.227795607] [red_target_detector]: frames=9 detected=yes center=(344.5, 240.0) area=33803 avg=4.03 ms
+[heartbeat_publisher-5] [INFO] [1796309786.022017817] [heartbeat_publisher]: published: Emirali heartbeat #210
+[heartbeat_subscriber-6] [INFO] [1796309786.022458820] [heartbeat_subscriber]: received: Emirali heartbeat #210
+[camera_monitor-4] [INFO] [1796309786.105391706] [camera_monitor]: width=640 height=480 encoding=rgb8 total=1738 rate=8 Hz
+[red_target_detector-9] [INFO] [1796309786.231425496] [red_target_detector]: frames=9 detected=yes center=(344.5, 240.0) area=33803 avg=3.62 ms

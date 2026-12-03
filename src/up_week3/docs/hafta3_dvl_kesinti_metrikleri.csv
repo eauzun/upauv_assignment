@@ -1,0 +1,4 @@
+﻿run_id,phase,start_sim_s,end_sim_s,filtered_samples,raw_samples,filtered_position_rmse_m,raw_position_rmse_m,injection_verified,source_result_json
+dropout,before,55,60,139,139,0.024851747430925313,0.2701816367874445,True,work/benchmarks/20261203_175242/dropout/result.json
+dropout,during,60,65,139,139,0.03285714423553709,0.6246858166715328,True,work/benchmarks/20261203_175242/dropout/result.json
+dropout,after,65,70,139,139,0.04075034033963714,1.187963246420348,True,work/benchmarks/20261203_175242/dropout/result.json

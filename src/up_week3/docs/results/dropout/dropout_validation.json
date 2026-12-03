@@ -1,0 +1,40 @@
+{
+  "fault_injection_verified": true,
+  "windows": [
+    {
+      "start": 60.0,
+      "end": 65.0,
+      "duration_sim_s": 5.0,
+      "phases": {
+        "filtered": {
+          "before": {
+            "samples": 139,
+            "position_rmse_m": 0.024851747430925313
+          },
+          "during": {
+            "samples": 139,
+            "position_rmse_m": 0.03285714423553709
+          },
+          "after": {
+            "samples": 139,
+            "position_rmse_m": 0.04075034033963714
+          }
+        },
+        "raw": {
+          "before": {
+            "samples": 139,
+            "position_rmse_m": 0.2701816367874445
+          },
+          "during": {
+            "samples": 139,
+            "position_rmse_m": 0.6246858166715328
+          },
+          "after": {
+            "samples": 139,
+            "position_rmse_m": 1.187963246420348
+          }
+        }
+      }
+    }
+  ]
+}

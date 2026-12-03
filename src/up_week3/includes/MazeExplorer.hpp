@@ -28,6 +28,7 @@ private:
  void odometry(const nav_msgs::msg::Odometry &msg);
  void scan(const sensor_msgs::msg::LaserScan &msg);
  void target(const vision_msgs::msg::Detection2DArray &msg);
+ void processTargets();
  void control();
  void publishMap();
  void diagnostics();
@@ -41,6 +42,9 @@ private:
  navigation::TargetTracker _tracker;
  navigation::Pose _pose;
  std::deque<Sample> _history;
+ std::deque<vision_msgs::msg::Detection2DArray> _pendingTargets;
+ std::string _targetReason="no detection callback";
+ double _targetCallbackTime=-1e9,_targetStamp=-1e9;
  nav_msgs::msg::Path _path;
  double _odomTime=-1e9,_scanTime=-1e9;
  double _mapTime=-1e9;

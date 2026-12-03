@@ -1,0 +1,95 @@
+{
+  "run_id": "dropout",
+  "maze": "a",
+  "lighting": "normal",
+  "origin": [
+    -5.0,
+    -5.0,
+    0.0
+  ],
+  "reason": "complete",
+  "evaluation_version": 2,
+  "hold_method": "continuous truth geometry with FOV/occlusion check; detector freshness reported separately",
+  "reported_complete": true,
+  "success": true,
+  "complete_time_sim_s": 171.232,
+  "completion_verified_hold_s": 9.431999999999988,
+  "max_valid_hold_s": 9.792000000000002,
+  "path_length_m": 36.00379233570146,
+  "collision_count": 0,
+  "collision_contact_episodes": 0,
+  "collision_geometry_episodes": 0,
+  "collision_count_method": "union of contact/SAT entry timestamps, merged within 0.25 s; brief gaps may merge contacts",
+  "contact_publisher_present": true,
+  "filtered": {
+    "samples": 4515,
+    "position_rmse_m": 0.035174494144169864,
+    "final_position_error_m": 0.02974692344940308,
+    "final_yaw_error_rad": 0.000777026842327319,
+    "last_matched_time": 171.208
+  },
+  "raw": {
+    "samples": 4655,
+    "position_rmse_m": 1.8119368576131143,
+    "final_position_error_m": 2.9752774099636135,
+    "final_yaw_error_rad": -0.3162839297849237,
+    "last_matched_time": 171.208
+  },
+  "failure": null,
+  "final_target_distance_m": 1.1864555012096873,
+  "final_projected_center_error": 0.07267998569105553,
+  "final_detected_center_error": 0.075,
+  "end_time_sim_s": 171.232,
+  "dvl_events": [
+    {
+      "sim_time": 60.0,
+      "enabled": false
+    },
+    {
+      "sim_time": 65.0,
+      "enabled": true
+    }
+  ],
+  "dropout_windows": [
+    {
+      "start": 60.0,
+      "end": 65.0,
+      "duration_sim_s": 5.0,
+      "phases": {
+        "filtered": {
+          "before": {
+            "samples": 139,
+            "position_rmse_m": 0.024851747430925313
+          },
+          "during": {
+            "samples": 139,
+            "position_rmse_m": 0.03285714423553709
+          },
+          "after": {
+            "samples": 139,
+            "position_rmse_m": 0.04075034033963714
+          }
+        },
+        "raw": {
+          "before": {
+            "samples": 139,
+            "position_rmse_m": 0.2701816367874445
+          },
+          "during": {
+            "samples": 139,
+            "position_rmse_m": 0.6246858166715328
+          },
+          "after": {
+            "samples": 139,
+            "position_rmse_m": 1.187963246420348
+          }
+        }
+      }
+    }
+  ],
+  "criteria": {
+    "zero_collisions": true,
+    "fusion_better": true,
+    "final_position_below_3_percent": true
+  }
+}
